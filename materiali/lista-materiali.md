@@ -37,13 +37,13 @@ Un prototipo completo. Fornitori proposti: RS Components Italia, Mouser, Robot-I
 | 🛒 | 12 | Kit cavi Qwiic | SparkFun | KIT-15081 | 1 | Catena dei Modulino |
 | 🛒 | 13 | LiDAR ToF TF-Luna 0,2–8 m | Benewake | TF-Luna | 1 | Gradini in discesa: puntato a terra circa 1,5 m davanti ai piedi |
 | 🤔 | 14 | Riga libera: eventuale Arduino USB Camera | Arduino | TPX00246 | 1 | Piano B se la OAK-D Lite non funziona sulla UNO Q |
+| 🛒 | 15 | Cuffie Bluetooth a conduzione ossea | a scelta | — | 1 | Ritorno vocale tramite il Bluetooth 5.1 della UNO Q; lasciano libere le orecchie |
 
 ## Da valutare
 
 | Stato | Componente | Q.tà | Uso | Note |
 |---|---|---|---|---|
 | 🤔 | Sensore ToF VL53L7CX 8×8 | 1 | Zona vicina a griglia, campo visivo largo | Non acquistato |
-| 🤔 | Cuffie Bluetooth a conduzione ossea | 1 | Ritorno vocale | La UNO Q ha già Wi-Fi 5 e Bluetooth 5.1 a bordo (lato Linux): non serve un modulo audio. Da verificare l'audio Bluetooth dentro App Lab |
 
 ## Giubbino (reparto Moda) — anno 2
 
