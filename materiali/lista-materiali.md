@@ -37,7 +37,7 @@ Un prototipo completo. Fornitori proposti: RS Components Italia, Mouser, Robot-I
 | 🛒 | 12 | Kit cavi Qwiic | SparkFun | KIT-15081 | 1 | Catena dei Modulino |
 | 🛒 | 13 | LiDAR ToF TF-Luna 0,2–8 m | Benewake | TF-Luna | 1 | Gradini in discesa: puntato a terra circa 1,5 m davanti ai piedi |
 | 🤔 | 14 | Riga libera: eventuale Arduino USB Camera | Arduino | TPX00246 | 1 | Piano B se la OAK-D Lite non funziona sulla UNO Q |
-| 🛒 | 15 | Cuffie Bluetooth a conduzione ossea | a scelta | — | 1 | Ritorno vocale tramite il Bluetooth 5.1 della UNO Q; lasciano libere le orecchie |
+| 🛒 | 15 | Cuffie Bluetooth a conduzione ossea | Creative (o Shokz) | Outlier Free+ (alt.: OpenMove) | 1 | Ritorno vocale tramite il Bluetooth 5.1 della UNO Q; lasciano libere le orecchie. Marchi con assistenza e recensioni indipendenti: evitare i modelli senza marca |
 
 ## Da valutare
 
