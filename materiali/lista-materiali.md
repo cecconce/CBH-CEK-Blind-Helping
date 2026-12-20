@@ -1,6 +1,6 @@
 # Lista materiali
 
-Aggiornata il 22 novembre 2026. I materiali del progetto sono acquistati dalla scuola.
+Aggiornata il 20 dicembre 2026. I materiali del progetto sono acquistati dalla scuola.
 
 Stato: ✅ disponibile · 📦 ordinato / in arrivo · 🛒 previsto · 🤔 da valutare
 
@@ -12,9 +12,11 @@ Stato: ✅ disponibile · 📦 ordinato / in arrivo · 🛒 previsto · 🤔 da 
 | ✅ | Hub USB-C | 1 | Monitor, tastiera, alimentazione | |
 | ✅ | Modulino Distance (VL53L4CD) | 1 | Zona vicina | Portata ~1,2 m, cono 18° |
 | ✅ | Modulino Vibro | 1 | Feedback tattile | |
-| ✅ | Sensore ToF VL53L1X (modulo rosso «VL53LXX») | 3 | Piano di riserva senza camera: uno 22° in alto, uno dritto, uno 30° in basso | Portata nominale 4 m, cono 27°. Pin da saldare; stesso indirizzo I²C dei Modulino Distance (serve il Modulino Hub o il pin SHUT) |
+| ✅ | Sensore ToF VL53L1X (modulo rosso «VL53LXX») | 3 | Piano di riserva senza camera: uno 22° in alto, uno dritto, uno 30° in basso | Portata nominale 4 m, cono 27°. Pin da saldare; stesso indirizzo I²C dei Modulino Distance (serve il Modulino Hub o il pin SHUT). Dic. 2026: uno provato sui pin SDA/SCL della UNO Q, riconosciuto, misura giusta a circa 31 cm (distanze maggiori non provate) |
 | ✅ | Webcam Logitech C270 | 1 | Riconoscimento oggetti (prototipo versione 3) | Non misura la profondità |
 | ✅ | Power bank UGREEN Nexode 20.000 mAh 130 W | 1 | Prove in laboratorio | |
+| ✅ | LiDAR ToF TF-Luna | 1 | In uso sul prototipo (app cbh-video): unica fonte della distanza, nel punto del mirino | Collegato alla seriale D0/D1, alimentato a 5 V. |
+| ✅ | Auricolare Bluetooth a conduzione ossea Shokz OpenRun | 1 | In uso sul prototipo: ritorno vocale dall'app cbh-video | Abbinato alla UNO Q; audio Bluetooth verificato a dicembre 2026. |
 | 📦 | Modulino Movement (IMU) | 1 | Fermo / cammina; correzione dell'angolo del busto per il TF-Luna | |
 | 📦 | Arduino UNO Q 4 GB, USB-C Hub 8 in 1, USB Camera, UNO Media Carrier | 1 cad. | Prove del prototipo |  |
 
@@ -42,6 +44,8 @@ Un prototipo completo.
 | 🛒 | 16 | Cavo Qwiic – jumper femmina 4 pin, flessibile | SparkFun | CAB-17261 | 3 | Mouser | Collegare su Qwiic i 3 VL53L1X già disponibili |
 | 🛒 | 17 | Arduino USB Camera | Arduino | TPX00246 | 1 | Arduino Store | Piano B se la OAK-D Lite non funziona sulla UNO Q (supportata in App Lab) |
 | 🛒 | 18 | Arduino USB-C Power Supply 45 W | Arduino | TPX00242 | 1 | Arduino Store | Alimentazione in laboratorio |
+
+La prova di compatibilità dell'audio Bluetooth è stata fatta a dicembre 2026 con l'auricolare Shokz OpenRun: la voce arriva all'auricolare da un'app App Lab.
 
 ## Da valutare
 
