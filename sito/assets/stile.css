@@ -1,0 +1,47 @@
+@font-face{font-family:Outfit;src:url(outfit.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--notte:#141a24;--oro:#dbb100;--bianco:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:var(--notte);color:var(--bianco);font:400 1.125rem/1.65 Inter,Arial,sans-serif}
+h1,h2,h3{font-family:Outfit,Arial,sans-serif;line-height:1.12;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+a{color:var(--oro);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--oro);outline-offset:4px;border-radius:2px}
+.largo{width:min(100% - 2.5rem,72rem);margin-inline:auto}
+.salta{position:absolute;left:1rem;top:-6rem;background:var(--notte);color:var(--bianco);padding:.75rem 1rem;z-index:9}
+.salta:focus{top:1rem}
+
+.testata{position:relative;background:var(--notte)}
+.fascia{background:var(--bianco) url(sfondo.webp) center/cover;color:var(--notte)}
+.menu{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-block:1rem}
+.menu a{color:var(--notte);font-weight:600;font-size:1rem;padding-block:.5rem}
+.fascia a:focus-visible{outline-color:var(--notte)}
+.titolo{padding:clamp(1.5rem,5vw,4rem) 0 clamp(1.5rem,3vw,2.5rem);max-width:74%}
+h1{font-size:clamp(2.5rem,8.2vw,6.75rem);font-weight:700;letter-spacing:-.02em}
+.autori{font:600 clamp(1rem,1.8vw,1.35rem)/1.4 Outfit,Arial,sans-serif;margin:.75rem 0 0}
+.sigla{font:700 clamp(2.75rem,8vw,6.25rem)/1.08 Outfit,Arial,sans-serif;color:var(--oro);margin:0;padding-block:clamp(2rem,5vw,4rem) clamp(3rem,7vw,6rem);max-width:60%}
+.sigla span{display:block}
+.modello{position:absolute;right:max(1.25rem,calc((100% - 72rem)/2));bottom:0;height:88%;width:auto;max-width:36%;object-fit:contain;object-position:bottom}
+
+section{padding-block:clamp(3rem,7vw,6rem)}
+section+section{border-top:1px solid #35405280}
+h2{font-size:clamp(2rem,5vw,3.75rem);font-weight:700;margin-bottom:clamp(1.5rem,4vw,3rem)}
+h3{font-size:1.35rem;font-weight:700;color:var(--oro);margin-bottom:.75rem}
+.tre{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem clamp(1.5rem,4vw,4rem)}
+blockquote{margin:0}
+strong{font-weight:700}
+.oro{color:var(--oro);font-weight:700}
+.testo{max-width:44rem}
+footer{border-top:1px solid #354052;padding-block:2rem 3rem;font-size:1rem}
+footer p{margin:0 0 .5rem}
+
+@media(max-width:52rem){.tre{grid-template-columns:1fr}}
+@media(max-width:40rem){
+ .titolo{max-width:none}
+ .autori{max-width:62%}
+ .sigla{max-width:58%;font-size:clamp(2.1rem,11.5vw,3.5rem);padding-block:3rem 5rem}
+ .modello{height:auto;width:34%;max-height:24rem;right:1.25rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body,.testata{background:#fff;color:#000}.sigla,h3,.oro,a{color:#6b5600}}

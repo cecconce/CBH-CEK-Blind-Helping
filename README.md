@@ -6,6 +6,8 @@ Progetto PTOF a.s. 2026/2027 – ISIS «Lino Zanussi» di Pordenone, in collabor
 Docente referente: Prof. Pierluigi Ceccon
 Studenti coinvolti: IPSIA (elettronica / MAT) e reparto Moda (confezione del giubbino)
 
+**Sito del progetto:** https://cecconce.github.io/CBH-CEK-Blind-Helping/ (italiano e inglese)
+
 ## L'idea
 
 Il cane guida si ferma davanti a un ostacolo entro circa **1 m**, con una copertura fino a **2 m in altezza** e **1,5 m in larghezza** (indicazioni del tecnico UICI Corrado Bortolin).
@@ -29,6 +31,7 @@ I Modulino si collegano in catena con cavi **Qwiic** al connettore della UNO Q, 
 ## Struttura del repository
 
 ```
+sito/                 sito web degli studenti (si pubblica da solo a ogni modifica)
 docs/
   decisioni.md        registro delle decisioni prese (con data)
   diario/             un file per ogni settimana di sviluppo (AAAA-Wnn.md)
