@@ -7,7 +7,7 @@
   // Testo grande e alto contrasto, ricordati sul dispositivo
   for (const id of ['grande', 'contrasto']) {
     const b = $('#' + id);
-    const set = on => { html.classList.toggle(id, on); b.setAttribute('aria-pressed', on); };
+    const set = on => { html.classList.toggle(id, on); b.textContent = T[id][+on]; b.classList.toggle('pieno', on); };
     try { set(localStorage.getItem('cbh-' + id) === '1'); } catch { }
     b.onclick = () => { const on = !html.classList.contains(id); set(on); try { localStorage.setItem('cbh-' + id, on ? '1' : '0'); } catch { } };
   }
@@ -29,7 +29,7 @@
     if (!S) { b.remove(); continue; }
     b.hidden = false; b.dataset.testo = b.textContent;
     b.onclick = async () => {
-      const mio = attivo === b; fermaCorsa(); zitto(); if (mio) return;
+      const mio = attivo === b; fermaCorsa(); spegni(); zitto(); if (mio) return;
       const g = giro; attivo = b; b.textContent = T.ferma;
       const zona = b.dataset.ascolta === 'tutto' ? $('#contenuto') : $('#' + b.dataset.ascolta);
       const pezzi = $$('h2,h3,h4,p,li,dt,dd,figcaption', zona)
@@ -67,28 +67,67 @@
     const [z, m] = d === 100 ? ['z1', T.metro] : d > 50 ? ['z2', T.vicino] : ['z3', T.pericolo];
     return [z, m.replace('{o}', o).replace('{O}', O).replace('{d}', d), true];
   };
+  let acceso = false;
   const disegna = () => {
     const [z, m, voce] = testo(), d = +dist.value;
     avv.className = z; avv.textContent = voce ? '“' + m + '”' : m;
     $('#cm').textContent = d + ' cm';
-    dist.setAttribute('aria-valuetext', T.cm.replace('{d}', d) + m);
+    dist.setAttribute('aria-valuetext', T.cm.replace('{d}', d) + (acceso ? '' : m)); // con l'avviso attivo parla già la voce
     const s = $('.scena'); s.dataset.z = z; s.style.setProperty('--d', (d - 20) / 180);
     $('#ostacolo').textContent = T.oggetti[ogg.selectedIndex];
   };
-  let corsa = 0;
-  function fermaCorsa() { corsa++; $('#avvicina').textContent = T.avvicina; }
-  const di = async () => { const m = testo()[1]; if (S && S.getVoices().length) await frase(m); else if (!$('#muto')) avv.insertAdjacentHTML('afterend', `<p id="muto" role="status">${T.muto}</p>`); };
-  dist.oninput = ogg.onchange = () => { fermaCorsa(); disegna(); };
-  $('#parla').onclick = () => { fermaCorsa(); zitto(); di(); };
   const pausa = ms => new Promise(r => setTimeout(r, ms));
-  $('#avvicina').onclick = async () => {
-    if ($('#avvicina').textContent === T.stop) { fermaCorsa(); zitto(); return; }
-    zitto(); const c = ++corsa; $('#avvicina').textContent = T.stop;
-    for (let d = 200; d >= 30; d -= 10) {
-      if (c !== corsa) return;
-      dist.value = d; disegna();
-      if ([100, 80, 50, 30].includes(d)) { await di(); await pausa(300); } else await pausa(350);
+
+  // Avviso sonoro: finché è attivo parla a ogni spostamento; sotto i 50 cm ripete il pericolo ogni 3 secondi
+  let turno = 0;
+  function spegni() {
+    if (!acceso) return;
+    acceso = false; turno++; if (S) S.cancel();
+    $('#parla').textContent = T.avviso[0]; $('#parla').classList.add('pieno'); disegna();
+  }
+  async function accendi() {
+    fermaLettura(); acceso = true; const n = ++turno;
+    $('#parla').textContent = T.avviso[1]; $('#parla').classList.remove('pieno'); disegna();
+    if (!S || !S.getVoices().length) { if (!$('#muto')) avv.insertAdjacentHTML('afterend', `<p id="muto" role="status">${T.muto}</p>`); return; }
+    $('#muto')?.remove();
+    let detto = '', zona = '', quando = 0;
+    await frase(T.attivo);
+    while (acceso && n === turno) {
+      const [z, m, voce] = testo();
+      if (!voce) detto = zona = '';
+      else if (m !== detto || (z === 'z3' && Date.now() - quando > 3000)) {
+        detto = m; zona = z; let finita = false;
+        frase(m).then(() => finita = true);
+        const via = Date.now();
+        // il pericolo interrompe subito l'avviso normale
+        while (!finita && acceso && n === turno && Date.now() - via < 8000) {
+          if (zona !== 'z3' && testo()[0] === 'z3') { S.cancel(); break; }
+          await pausa(60);
+        }
+        quando = Date.now();
+      }
+      await pausa(80);
     }
+  }
+  const fermaLettura = zitto;
+  $('#parla').onclick = () => { if (acceso) { fermaCorsa(); spegni(); } else accendi(); };
+  dist.oninput = ogg.onchange = () => { fermaCorsa(); disegna(); };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) { fermaCorsa(); spegni(); } });
+
+  // Dimostrazione: l'ostacolo si avvicina da solo, con l'avviso attivo
+  let corsa = 0, mia = false;
+  function fermaCorsa() { corsa++; $('#avvicina').textContent = T.avvicina; if (mia) { mia = false; spegni(); } }
+  $('#avvicina').onclick = async () => {
+    if ($('#avvicina').textContent === T.stop) { fermaCorsa(); return; }
+    const c = ++corsa; $('#avvicina').textContent = T.stop;
+    dist.value = 200; disegna();
+    if (!acceso) { mia = true; accendi(); }
+    await pausa(1500);
+    for (let d = 190; d >= 30; d -= 10) {
+      if (c !== corsa) return;
+      dist.value = d; disegna(); await pausa(d > 100 ? 350 : 900);
+    }
+    await pausa(3500);
     if (c === corsa) fermaCorsa();
   };
   if (S) S.getVoices();

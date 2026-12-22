@@ -4,26 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CBH Project – Cek Blind Helping</title>
-<meta name="description" content="The ETA vest that alerts people with visual impairments to obstacles: an open-source project by class 3A at ISIS Zanussi, Pordenone, Italy.">
+<meta name="description" content="The ETA vest that alerts blind and visually impaired people to obstacles: an open-source project by class 3A at ISIS Zanussi, Pordenone, Italy.">
 <link rel="canonical" href="https://cecconce.github.io/CBH-CEK-Blind-Helping/en/">
 <link rel="alternate" hreflang="it" href="https://cecconce.github.io/CBH-CEK-Blind-Helping/">
 <link rel="alternate" hreflang="en" href="https://cecconce.github.io/CBH-CEK-Blind-Helping/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CBH Project – Cek Blind Helping">
-<meta property="og:description" content="The ETA vest that alerts people with visual impairments to obstacles: an open-source project by class 3A at ISIS Zanussi, Pordenone, Italy.">
+<meta property="og:description" content="The ETA vest that alerts blind and visually impaired people to obstacles: an open-source project by class 3A at ISIS Zanussi, Pordenone, Italy.">
 <meta property="og:url" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/en/">
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="../assets/icona.png">
-<link rel="stylesheet" href="../assets/stile.css?v=2">
-<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Bring the obstacle closer", "stop": "Stop", "muto": "This device has no voice available: read the written alert."}</script>
-<script src="../assets/sito.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/stile.css?v=3">
+<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Bring the obstacle closer", "stop": "Stop the obstacle", "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
+<script src="../assets/sito.js?v=3" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
 <div class="strumenti solo-js" role="region" aria-label="Reading tools"><div class="largo">
-  <button type="button" id="grande" aria-pressed="false">Large text</button>
-  <button type="button" id="contrasto" aria-pressed="false">High contrast</button>
+  <button type="button" id="grande">Large text</button>
+  <button type="button" id="contrasto">High contrast</button>
   <button type="button" id="leggi" data-ascolta="tutto">Listen to the whole page</button>
 </div></div>
 <header class="testata">
@@ -43,8 +43,9 @@
 <section id="progetto" class="" aria-labelledby="t-progetto"><div class="largo">
   <h2 id="t-progetto">First of all</h2>
   <button type="button" class="ascolta" data-ascolta="progetto" aria-describedby="t-progetto" hidden>Listen to this section</button>
+  <p class="nota alta">The project is at an embryonic stage: what you see is a first prototype. It will run for two school years, 2026/27 and 2027/28, and it will be open source: everyone will be able to use it and improve it.</p>
   <div class="tre">
-    <div><h3>A personal project</h3><blockquote><p>“I decided to propose this project to my students and make it open source out of a personal wish to help people with visual impairments”</p></blockquote></div>
+    <div><h3>A personal project</h3><blockquote><p>“I decided to propose this project to my students and make it open source out of a personal wish to help blind and visually impaired people”</p></blockquote></div>
     <div><h3>What is ETA?</h3><p>The CBH project (Cek Blind Helping) is an ETA (Electronic Travel Aid) vest covered with video cameras that record what surrounds the wearer, thanks to an Arduino with artificial intelligence that reports obstacles in real time through bone-conduction earphones.</p></div>
     <div><h3>Who are we?</h3><p>We are a group of students from ISIS Zanussi in Pordenone who want to show what we can do by building an unprecedented project.</p></div>
   </div>
@@ -54,7 +55,7 @@
   <button type="button" class="ascolta" data-ascolta="problema" aria-describedby="t-problema" hidden>Listen to this section</button>
   <div class="tre">
     <p>Guide dogs have been used for many years, but they have not always been accessible to everyone, given the high costs of adopting and keeping one, which not everybody can keep up with.</p>
-    <p>That is why, to support people with visual impairments, we came up with a <strong>solution</strong>: ETA, a vest connected to <strong>cameras</strong> that will allow the wearer to <strong>perceive</strong> all the objects and impending dangers around them.</p>
+    <p>That is why, to support blind and visually impaired people, we came up with a <strong>solution</strong>: ETA, a vest connected to <strong>cameras</strong> that will allow the wearer to <strong>perceive</strong> all the objects and impending dangers around them.</p>
     <div><p>Each of us is giving our best to this work, and a first release is expected in <strong>2028</strong>.</p>
     <p class="oro">For us, seeing is not just a possibility but also a right that belongs to everyone: to explore what surrounds us and see the beauty our planet has left us.</p></div>
   </div>
@@ -69,7 +70,7 @@
   <button type="button" class="ascolta" data-ascolta="tecnologie" aria-describedby="t-tecnologie" hidden>Listen to this section</button>
   <div class="testo">
     <p>We used an Arduino Q, programmed in C++, Python and with Arduino App Lab. On the vest it is powered by two power banks and connected to a video camera that transmits to the Arduino in real time.</p>
-    <p>Using artificial intelligence, the Arduino reports any obstacles to the blind person through bone-conduction earphones. We chose this type of earphone to leave hearing free (one of the most important and developed senses of a person with a visual impairment).</p>
+    <p>Using artificial intelligence, the Arduino reports any obstacles to blind and visually impaired people through bone-conduction earphones. We chose this type of earphone to leave hearing free (one of the most important and developed senses of blind and visually impaired people).</p>
     <p><span class="oro">The video camera</span> is the official Arduino one, which connects to the board with a USB cable.</p>
     <p><span class="oro">The Arduino Q</span> is a hybrid board in the Uno format, with a “dual brain” architecture (two distinct, complementary processing units). It combines a Linux microprocessor with a real-time microcontroller.</p>
     <p><span class="oro">The artificial intelligence</span> will be trained by us to recognise different obstacles.</p>
@@ -93,7 +94,7 @@
 <section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
   <h2 id="t-prova">Try the alerts</h2>
   <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Listen to this section</button>
-  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Move the obstacle and hear what the vest would say. This is a simulation: the voice is your device’s own.</span></p>
+  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Press “Turn alert on” and move the obstacle: you will hear what the vest would say until you press “Turn alert off”. This is a simulation: the voice is your device’s own.</span></p>
   <div class="simulatore solo-js">
     <div class="scena" aria-hidden="true"><img src="../assets/giubbino.webp" width="448" height="1170" alt=""><div class="pista"><i class="raggio"></i><b id="ostacolo"></b></div></div>
     <div class="comandi">
@@ -101,7 +102,7 @@
       <div class="cresce"><label for="distanza">Distance: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
     </div>
     <p id="avviso" class="z0"></p>
-    <div class="guida"><button type="button" id="parla" class="pieno">Hear the alert</button><button type="button" id="avvicina">Bring the obstacle closer</button></div>
+    <div class="guida"><button type="button" id="parla" class="pieno">Turn alert on</button><button type="button" id="avvicina">Bring the obstacle closer</button></div>
   </div>
   <h3>The voice rules</h3>
   <ul class="soglie"><li class="z0"><strong>Beyond 1 metre</strong><span>Silence</span><small>It does not mean all clear</small></li><li class="z1"><strong>1 metre</strong><span>“Warning, person at 1 metre”</span><small>As soon as 1 metre is reached</small></li><li class="z2"><strong>From 1 metre to 50 cm</strong><span>“Person at 80 centimetres”</span><small>Every 5 seconds, if it gets closer</small></li><li class="z3"><strong>50 cm and below</strong><span>“Danger! Person at 40 centimetres”</span><small>Every 3 seconds, until it moves away</small></li></ul>
@@ -109,13 +110,13 @@
 <section id="stato" class="" aria-labelledby="t-stato"><div class="largo">
   <h2 id="t-stato">Where we are now</h2>
   <button type="button" class="ascolta" data-ascolta="stato" aria-describedby="t-stato" hidden>Listen to this section</button>
-  <p class="intro">Status of the prototype on 20 December 2026.</p>
+  <p class="intro">We are still at an embryonic stage. This is the status of the prototype on 20 December 2026: it will change and grow over the two school years of work.</p>
   <div class="tre">
     <div><h3>Working</h3><ul><li>App, LiDAR and recognition</li><li>Voice in the headset, at the right speed</li><li>Alerts when an object gets closer</li></ul></div>
     <div><h3>To do now</h3><ul><li>Add the VL53L1X and the Modulino boards</li><li>Teach the AI the objects not on its list</li><li>Finish testing the CBH Video 10 app</li></ul></div>
     <div><h3>Limits to remember</h3><ul><li>It checks a single point</li><li>It may get the object’s name wrong</li><li>It may miss glass and steps</li></ul></div>
   </div>
-  <p class="nota">This is a prototype: it does not replace the white cane.</p>
+  <p class="nota">This is an early-stage prototype: it does not replace the white cane.</p>
   <div class="foto"><figure><img src="../assets/scheda.webp" width="1100" height="862" loading="lazy" alt="Photo: the prototype’s blue Arduino UNO Q board, with coloured wires on its pins and a small Modulino board connected on the right."><figcaption>The prototype’s Arduino UNO Q, with a Modulino connected.</figcaption></figure><figure><img src="../assets/lidar.webp" width="800" height="952" loading="lazy" alt="Close-up photo of the TF-Luna LiDAR: a small black case with two round lenses, transmitter and receiver, and coloured wires."><figcaption>The TF-Luna LiDAR: the two lenses are the transmitter and the receiver.</figcaption></figure><figure><img src="../assets/banco.webp" width="766" height="1400" loading="lazy" alt="Photo from above of the test bench: the LiDAR, the Arduino UNO Q board and the Modulino boards connected in a row with small cables."><figcaption>The test bench, December 2026.</figcaption></figure></div>
 </div></section>
 <section id="scuola" class="" aria-labelledby="t-scuola"><div class="largo">
@@ -126,6 +127,7 @@
     <div><h3>Fashion department</h3><ul><li>Makes the wearable garment</li><li>Ergonomics and fit</li><li>Sewn velcro, pockets, tidy cables</li><li>A look that does not stigmatise</li></ul></div>
   </div>
   <h3 class="grande">Why open source</h3>
+  <p class="intro">The project will be open source: anyone will be able to use it, rebuild it and improve it. It will run for two school years.</p>
   <div class="due">
     <div><h4>Accessible to all</h4><p>Other schools, associations and families can rebuild and improve it: it breaks down costs and barriers.</p></div>
     <div><h4>Transparent</h4><p>On a safety-related device, being able to see how it works is essential.</p></div>
