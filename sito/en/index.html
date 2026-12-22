@@ -16,18 +16,20 @@
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="../assets/icona.png">
 <link rel="stylesheet" href="../assets/stile.css">
+<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Bring the obstacle closer", "stop": "Stop", "muto": "This device has no voice available: read the written alert."}</script>
+<script src="../assets/sito.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
+<div class="strumenti solo-js" role="region" aria-label="Reading tools"><div class="largo">
+  <button type="button" id="grande" aria-pressed="false">Large text</button>
+  <button type="button" id="contrasto" aria-pressed="false">High contrast</button>
+  <button type="button" id="leggi" data-ascolta="tutto">Listen to the whole page</button>
+</div></div>
 <header class="testata">
   <div class="fascia">
     <div class="largo">
-      <nav class="menu" aria-label="Main menu">
-        <a href="#progetto">The project</a>
-        <a href="#problema">The problem</a>
-        <a href="#tecnologie">Technology</a>
-        <a href="../" lang="it" hreflang="it">Italiano</a>
-      </nav>
+      <nav class="menu" aria-label="Main menu"><a href="#progetto">The project</a><a href="#problema">The problem</a><a href="#tecnologie">Technology</a><a href="#funziona">How it works</a><a href="#prova">Try the alerts</a><a href="#stato">Status</a><a href="#scuola">The school</a><a href="../" lang="it" hreflang="it">Italiano</a></nav>
       <div class="titolo">
         <h1>CBH Project</h1>
         <p class="autori">Project lead: Prof. Pierluigi Ceccon<br>Class 3A, Zanussi</p>
@@ -38,40 +40,103 @@
   <img class="modello" src="../assets/giubbino.webp" width="448" height="1170" alt="Illustration: a young man in dark glasses wears the CBH vest, a yellow vest with reflective bands and eight small black sensors on the front.">
 </header>
 <main id="contenuto" tabindex="-1">
-<section id="progetto" aria-labelledby="t1"><div class="largo">
-  <h2 id="t1">First of all</h2>
+<section id="progetto" class="" aria-labelledby="t-progetto"><div class="largo">
+  <h2 id="t-progetto">First of all</h2>
+  <button type="button" class="ascolta" data-ascolta="progetto" aria-describedby="t-progetto" hidden>Listen to this section</button>
   <div class="tre">
-    <div><h3>A personal project</h3>
-      <blockquote><p>“I decided to propose this project to my students and make it open source out of a personal wish to help people with visual impairments”</p></blockquote></div>
-    <div><h3>What is ETA?</h3>
-      <p>The CBH project (Cek Blind Helping) is an ETA (Electronic Travel Aid) vest covered with video cameras that record what surrounds the wearer, thanks to an Arduino with artificial intelligence that reports obstacles in real time through bone-conduction earphones.</p></div>
-    <div><h3>Who are we?</h3>
-      <p>We are a group of students from ISIS Zanussi in Pordenone who want to show what we can do by building an unprecedented project.</p></div>
+    <div><h3>A personal project</h3><blockquote><p>“I decided to propose this project to my students and make it open source out of a personal wish to help people with visual impairments”</p></blockquote></div>
+    <div><h3>What is ETA?</h3><p>The CBH project (Cek Blind Helping) is an ETA (Electronic Travel Aid) vest covered with video cameras that record what surrounds the wearer, thanks to an Arduino with artificial intelligence that reports obstacles in real time through bone-conduction earphones.</p></div>
+    <div><h3>Who are we?</h3><p>We are a group of students from ISIS Zanussi in Pordenone who want to show what we can do by building an unprecedented project.</p></div>
   </div>
 </div></section>
-<section id="problema" aria-labelledby="t2"><div class="largo">
-  <h2 id="t2">What problem does the CBH project solve?</h2>
+<section id="problema" class="" aria-labelledby="t-problema"><div class="largo">
+  <h2 id="t-problema">What problem does the CBH project solve?</h2>
+  <button type="button" class="ascolta" data-ascolta="problema" aria-describedby="t-problema" hidden>Listen to this section</button>
   <div class="tre">
     <p>Guide dogs have been used for many years, but they have not always been accessible to everyone, given the high costs of adopting and keeping one, which not everybody can keep up with.</p>
     <p>That is why, to support people with visual impairments, we came up with a <strong>solution</strong>: ETA, a vest connected to <strong>cameras</strong> that will allow the wearer to <strong>perceive</strong> all the objects and impending dangers around them.</p>
     <div><p>Each of us is giving our best to this work, and a first release is expected in <strong>2028</strong>.</p>
-      <p class="oro">For us, seeing is not just a possibility but also a right that belongs to everyone: to explore what surrounds us and see the beauty our planet has left us.</p></div>
+    <p class="oro">For us, seeing is not just a possibility but also a right that belongs to everyone: to explore what surrounds us and see the beauty our planet has left us.</p></div>
+  </div>
+  <div class="due alto"><figure><img src="../assets/cane-guida.webp" width="1100" height="880" loading="lazy" alt="Illustration: a person with a white cane and a guide dog walks towards a transparent volume showing the space the dog checks: 1 metre deep, 1.5 metres wide and 2 metres high."><figcaption>The guide dog’s “protection volume”.</figcaption></figure>
+    <div><h3>Our benchmark: the guide dog</h3>
+      <p>A guide dog stops the person in front of obstacles within about 1 metre, up to 2 metres high and 1.5 metres wide. It is reliable, but not accessible to everyone:</p>
+      <ul><li>waiting lists, high costs, living conditions;</li><li>the white cane does not protect the torso and head;</li><li>affordable, replicable aids are needed.</li></ul></div>
   </div>
 </div></section>
-<section id="tecnologie" aria-labelledby="t3"><div class="largo">
-  <h2 id="t3">Technology</h2>
+<section id="tecnologie" class="" aria-labelledby="t-tecnologie"><div class="largo">
+  <h2 id="t-tecnologie">Technology</h2>
+  <button type="button" class="ascolta" data-ascolta="tecnologie" aria-describedby="t-tecnologie" hidden>Listen to this section</button>
   <div class="testo">
     <p>We used an Arduino Q, programmed in C++, Python and with Arduino App Lab. On the vest it is powered by two power banks and connected to a video camera that transmits to the Arduino in real time.</p>
     <p>Using artificial intelligence, the Arduino reports any obstacles to the blind person through bone-conduction earphones. We chose this type of earphone to leave hearing free (one of the most important and developed senses of a person with a visual impairment).</p>
     <p><span class="oro">The video camera</span> is the official Arduino one, which connects to the board with a USB cable.</p>
     <p><span class="oro">The Arduino Q</span> is a hybrid board in the Uno format, with a “dual brain” architecture (two distinct, complementary processing units). It combines a Linux microprocessor with a real-time microcontroller.</p>
-    <p><span class="oro">AI trained</span> by us to recognise different obstacles.</p>
+    <p><span class="oro">The artificial intelligence</span> will be trained by us to recognise different obstacles.</p>
+  </div>
+</div></section>
+<section id="funziona" class="" aria-labelledby="t-funziona"><div class="largo">
+  <h2 id="t-funziona">How the prototype works</h2>
+  <button type="button" class="ascolta" data-ascolta="funziona" aria-describedby="t-funziona" hidden>Listen to this section</button>
+  <p class="intro">It says out loud what is ahead and how far away it is. The system always repeats three steps and works without the Internet.</p>
+  <ol class="tre passi">
+    <li><h3>Measure</h3><p>The LiDAR measures the distance of the point at the centre of the scene: the crosshair.</p></li>
+    <li><h3>Recognise</h3><p>The webcam films the scene and artificial intelligence names the objects.</p></li>
+    <li><h3>Alert</h3><p>If the object in the crosshair is close, the headset says what it is and how far away.</p></li>
+  </ol>
+  <h3 class="grande" id="t-schema">Block diagram</h3>
+  <p class="intro"><span class="solo-js">Choose a block to read what it does, or follow the signal one step at a time.</span> The signal enters from the LiDAR and the webcam, passes through the Arduino UNO Q and goes out to the headset and the PC. The dashed blocks are the next ones to be added.</p>
+  <div class="schema" id="schema" role="group" aria-label="Diagram blocks"><div class="scheda" aria-hidden="true"><span>Arduino UNO Q</span></div><button type="button" class="blocco in" style="grid-area:lidar" data-blocco="lidar" aria-pressed="false"><strong>TF-Luna LiDAR</strong> <span>distance of one point</span></button><div class="freccia" style="grid-area:f1" aria-hidden="true"><span>D0/D1</span></div><button type="button" class="blocco cpu" style="grid-area:mcu" data-blocco="mcu" aria-pressed="false"><strong>Microcontroller</strong> <span>reads the LiDAR 50 times per second</span></button><button type="button" class="blocco link" style="grid-area:bridge" data-blocco="bridge" aria-pressed="false"><strong>Bridge</strong> <span>10 messages per second</span></button><button type="button" class="blocco in" style="grid-area:webcam" data-blocco="webcam" aria-pressed="false"><strong>USB webcam</strong> <span>images of the scene</span></button><div class="freccia" style="grid-area:f2" aria-hidden="true"><span>USB</span></div><button type="button" class="blocco cpu" style="grid-area:linux" data-blocco="linux" aria-pressed="false"><strong>Linux processor</strong> <span>combines distance and objects, decides what to say</span></button><div class="freccia" style="grid-area:f3" aria-hidden="true"><span>Bluetooth</span></div><button type="button" class="blocco out" style="grid-area:ear" data-blocco="ear" aria-pressed="false"><strong>Shokz headset</strong> <span>voice alerts</span></button><div class="freccia" style="grid-area:f4" aria-hidden="true"><span>Wi-Fi</span></div><button type="button" class="blocco out" style="grid-area:pc" data-blocco="pc" aria-pressed="false"><strong>PC or phone</strong> <span>monitoring for the technician</span></button><button type="button" class="blocco new" style="grid-area:vl" data-blocco="vl" aria-pressed="false"><strong>VL53L1X</strong> <span>to be added · SDA/SCL pins</span></button><button type="button" class="blocco new" style="grid-area:mod" data-blocco="mod" aria-pressed="false"><strong>Modulino boards</strong> <span>to be added · distance, movement, vibration</span></button></div>
+  <div class="guida solo-js"><button type="button" id="indietro">Back</button><button type="button" id="avanti" class="pieno">Follow the signal</button><p id="passo" aria-live="polite"></p></div>
+  <div id="dettagli" role="region" aria-label="Block explanation" aria-live="polite"><article id="d-lidar" class="dettaglio"><h4>TF-Luna LiDAR</h4><p>It measures the time infrared light takes to go out and come back: the longer it takes, the farther away the obstacle is.</p><dl><div><dt>What it is for</dt><dd>It gives the distance announced by the voice.</dd></div><div><dt>How it connects</dt><dd>Yellow wire to pin D0, blue to D1 (optional), 5 V power and GND.</dd></div><div><dt>In the project</dt><dd>It accepts readings from 20 cm to 8 metres, 50 times per second.</dd></div><div><dt>Limitation</dt><dd>It measures a single point. It may miss glass.</dd></div></dl></article><article id="d-mcu" class="dettaglio"><h4>Microcontroller</h4><p>The fast, punctual brain of the Arduino UNO Q: it does the jobs that need precise timing.</p><dl><div><dt>What it is for</dt><dd>It reads the LiDAR every 20 milliseconds and discards readings with too weak a signal.</dd></div><div><dt>How it connects</dt><dd>It sends the distances to the Linux side through the Bridge.</dd></div></dl></article><article id="d-bridge" class="dettaglio"><h4>Bridge</h4><p>The internal link between the board’s two brains.</p><dl><div><dt>What it is for</dt><dd>It carries the distances from the microcontroller to the Linux processor, 10 messages per second.</dd></div></dl></article><article id="d-webcam" class="dettaglio"><h4>USB webcam</h4><p>It films the scene. Artificial intelligence recognises the objects and names them.</p><dl><div><dt>How it connects</dt><dd>USB cable, also through a hub.</dd></div><div><dt>In the project</dt><dd>10 images per second; the AI analyses about 2 of them.</dd></div><div><dt>Limitation</dt><dd>The distance is known only for the object under the crosshair. For the others, only the name is known.</dd></div><div><dt>To do</dt><dd>Teach the AI the objects that are not on its list yet.</dd></div></dl></article><article id="d-linux" class="dettaglio"><h4>Linux processor</h4><p>The powerful brain of the Arduino UNO Q: it does the heavy computing, with no need for the Internet.</p><dl><div><dt>What it is for</dt><dd>It recognises objects with AI, matches them to the distance and chooses the phrase to say.</dd></div><div><dt>In the project</dt><dd>It also builds the 3D scan and the web page. Programs are loaded from a PC with Arduino App Lab, one app at a time.</dd></div></dl></article><article id="d-ear" class="dettaglio"><h4>Shokz headset</h4><p>It transmits sound through small vibrations on the bone in front of the ear (bone conduction).</p><dl><div><dt>What it is for</dt><dd>It delivers the alerts while leaving the ears free: traffic, people and the cane can still be heard.</dd></div><div><dt>How it connects</dt><dd>Bluetooth, wireless. The phrases are recorded on the board.</dd></div><div><dt>Limitation</dt><dd>If it runs out of battery or is switched off, it cannot give alerts.</dd></div></dl></article><article id="d-pc" class="dettaglio"><h4>PC or phone</h4><p>It shows the video with the recognised objects and the 3D scan of the room.</p><dl><div><dt>What it is for</dt><dd>The technician checks that the system is working. The wearer does not need it.</dd></div><div><dt>How it connects</dt><dd>Wi-Fi: same network as the board, with an ordinary browser.</dd></div><div><dt>Privacy</dt><dd>The video is not recorded, but anyone on the same network can see it.</dd></div></dl></article><article id="d-vl" class="dettaglio"><h4>VL53L1X</h4><p>A second infrared (laser) distance sensor, connected over the I²C bus at 3.3 V.</p><dl><div><dt>What it is for</dt><dd>It could check a second point, for example lower down. Its position is still to be decided.</dd></div><div><dt>Test done</dt><dd>It measures correctly at about 31 cm. Longer distances have not been tested.</dd></div></dl></article><article id="d-mod" class="dettaglio"><h4>Modulino boards</h4><p>Small Arduino boards, each with a single job.</p><dl><div><dt>What it is for</dt><dd>They will add close-range distance, movement sensing and vibration alerts.</dd></div></dl></article></div>
+</div></section>
+<section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
+  <h2 id="t-prova">Try the alerts</h2>
+  <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Listen to this section</button>
+  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Move the obstacle and hear what the vest would say. This is a simulation: the voice is your device’s own.</span></p>
+  <div class="simulatore solo-js">
+    <div class="scena" aria-hidden="true"><img src="../assets/giubbino.webp" width="448" height="1170" alt=""><div class="pista"><i class="raggio"></i><b id="ostacolo"></b></div></div>
+    <div class="comandi">
+      <div><label for="oggetto">Obstacle</label><select id="oggetto"><option>Person</option><option>Chair</option><option>Table</option><option>Bicycle</option><option>Unrecognised object</option></select></div>
+      <div class="cresce"><label for="distanza">Distance: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
+    </div>
+    <p id="avviso" class="z0"></p>
+    <div class="guida"><button type="button" id="parla" class="pieno">Hear the alert</button><button type="button" id="avvicina">Bring the obstacle closer</button></div>
+  </div>
+  <h3>The voice rules</h3>
+  <ul class="soglie"><li class="z0"><strong>Beyond 1 metre</strong><span>Silence</span><small>It does not mean all clear</small></li><li class="z1"><strong>1 metre</strong><span>“Warning, person at 1 metre”</span><small>As soon as 1 metre is reached</small></li><li class="z2"><strong>From 1 metre to 50 cm</strong><span>“Person at 80 centimetres”</span><small>Every 5 seconds, if it gets closer</small></li><li class="z3"><strong>50 cm and below</strong><span>“Danger! Person at 40 centimetres”</span><small>Every 3 seconds, until it moves away</small></li></ul>
+</div></section>
+<section id="stato" class="" aria-labelledby="t-stato"><div class="largo">
+  <h2 id="t-stato">Where we are now</h2>
+  <button type="button" class="ascolta" data-ascolta="stato" aria-describedby="t-stato" hidden>Listen to this section</button>
+  <p class="intro">Status of the prototype on 20 December 2026.</p>
+  <div class="tre">
+    <div><h3>Working</h3><ul><li>App, LiDAR and recognition</li><li>Voice in the headset, at the right speed</li><li>Alerts when an object gets closer</li></ul></div>
+    <div><h3>To do now</h3><ul><li>Add the VL53L1X and the Modulino boards</li><li>Teach the AI the objects not on its list</li><li>Finish testing the CBH Video 10 app</li></ul></div>
+    <div><h3>Limits to remember</h3><ul><li>It checks a single point</li><li>It may get the object’s name wrong</li><li>It may miss glass and steps</li></ul></div>
+  </div>
+  <p class="nota">This is a prototype: it does not replace the white cane.</p>
+  <div class="foto"><figure><img src="../assets/scheda.webp" width="1100" height="862" loading="lazy" alt="Photo: the prototype’s blue Arduino UNO Q board, with coloured wires on its pins and a small Modulino board connected on the right."><figcaption>The prototype’s Arduino UNO Q, with a Modulino connected.</figcaption></figure><figure><img src="../assets/lidar.webp" width="800" height="952" loading="lazy" alt="Close-up photo of the TF-Luna LiDAR: a small black case with two round lenses, transmitter and receiver, and coloured wires."><figcaption>The TF-Luna LiDAR: the two lenses are the transmitter and the receiver.</figcaption></figure><figure><img src="../assets/banco.webp" width="766" height="1400" loading="lazy" alt="Photo from above of the test bench: the LiDAR, the Arduino UNO Q board and the Modulino boards connected in a row with small cables."><figcaption>The test bench, December 2026.</figcaption></figure></div>
+</div></section>
+<section id="scuola" class="" aria-labelledby="t-scuola"><div class="largo">
+  <h2 id="t-scuola">An aid born at school</h2>
+  <button type="button" class="ascolta" data-ascolta="scuola" aria-describedby="t-scuola" hidden>Listen to this section</button>
+  <div class="due">
+    <div><h3>Electronics and electrical engineering</h3><ul><li>Designs the electronic system</li><li>Sensors, fusion and feedback</li><li>AI and firmware</li><li>Testing and documentation</li></ul></div>
+    <div><h3>Fashion department</h3><ul><li>Makes the wearable garment</li><li>Ergonomics and fit</li><li>Sewn velcro, pockets, tidy cables</li><li>A look that does not stigmatise</li></ul></div>
+  </div>
+  <h3 class="grande">Why open source</h3>
+  <div class="due">
+    <div><h4>Accessible to all</h4><p>Other schools, associations and families can rebuild and improve it: it breaks down costs and barriers.</p></div>
+    <div><h4>Transparent</h4><p>On a safety-related device, being able to see how it works is essential.</p></div>
+    <div><h4>Lasting</h4><p>The work lives on beyond the school year and can be improved by those who come next.</p></div>
+    <div><h4>Ethical and consistent</h4><p>No profiting from disability; and it is consistent with the open Arduino ecosystem.</p></div>
   </div>
 </div></section>
 </main>
 <footer>
   <div class="largo">
-    <p>ISIS «Lino Zanussi», Pordenone, Italy</p>
+    <p>ISIS «Lino Zanussi», Pordenone, Italy. Project lead: Prof. Pierluigi Ceccon.</p>
     <p><a href="https://github.com/cecconce/CBH-CEK-Blind-Helping">Project code and documentation on GitHub</a></p>
   </div>
 </footer>

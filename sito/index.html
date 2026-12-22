@@ -16,21 +16,23 @@
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="assets/icona.png">
 <link rel="stylesheet" href="assets/stile.css">
+<script type="application/json" id="testi">{"lang": "it-IT", "ascolta": "Ascolta questa parte", "ferma": "Ferma la lettura", "segui": "Segui il segnale", "avanti": "Avanti", "ricomincia": "Ricomincia", "passo": "Passo {n} di {t}", "silenzio": "Silenzio. Non vuol dire via libera.", "oggetti": ["Persona", "Sedia", "Tavolo", "Bicicletta", "Ostacolo"], "metro": "Attenzione, {o} a 1 metro", "vicino": "{O} a {d} centimetri", "pericolo": "Pericolo! {O} a {d} centimetri", "cm": "{d} centimetri. ", "avvicina": "Fai avvicinare l’ostacolo", "stop": "Ferma", "muto": "Questo dispositivo non ha una voce disponibile: leggi l’avviso scritto."}</script>
+<script src="assets/sito.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
+<div class="strumenti solo-js" role="region" aria-label="Strumenti di lettura"><div class="largo">
+  <button type="button" id="grande" aria-pressed="false">Testo grande</button>
+  <button type="button" id="contrasto" aria-pressed="false">Alto contrasto</button>
+  <button type="button" id="leggi" data-ascolta="tutto">Ascolta tutta la pagina</button>
+</div></div>
 <header class="testata">
   <div class="fascia">
     <div class="largo">
-      <nav class="menu" aria-label="Menu principale">
-        <a href="#progetto">Il progetto</a>
-        <a href="#problema">Il problema</a>
-        <a href="#tecnologie">Tecnologie</a>
-        <a href="en/" lang="en" hreflang="en">English</a>
-      </nav>
+      <nav class="menu" aria-label="Menu principale"><a href="#progetto">Il progetto</a><a href="#problema">Il problema</a><a href="#tecnologie">Tecnologie</a><a href="#funziona">Come funziona</a><a href="#prova">Prova gli avvisi</a><a href="#stato">A che punto siamo</a><a href="#scuola">La scuola</a><a href="en/" lang="en" hreflang="en">English</a></nav>
       <div class="titolo">
         <h1>Progetto CBH</h1>
-        <p class="autori">Referente: Prof. Pierluigi Ceccon<br>Classe 3ª A Zanussi</p>
+        <p class="autori">Referente Prof. Pierluigi Ceccon<br>Classe 3ª A Zanussi</p>
       </div>
     </div>
   </div>
@@ -38,40 +40,103 @@
   <img class="modello" src="assets/giubbino.webp" width="448" height="1170" alt="Illustrazione: un ragazzo con occhiali scuri indossa il giubbino CBH, un gilet giallo con bande riflettenti e otto piccoli sensori neri sul davanti.">
 </header>
 <main id="contenuto" tabindex="-1">
-<section id="progetto" aria-labelledby="t1"><div class="largo">
-  <h2 id="t1">Prima di tutto</h2>
+<section id="progetto" class="" aria-labelledby="t-progetto"><div class="largo">
+  <h2 id="t-progetto">Prima di tutto</h2>
+  <button type="button" class="ascolta" data-ascolta="progetto" aria-describedby="t-progetto" hidden>Ascolta questa parte</button>
   <div class="tre">
-    <div><h3>Un progetto personale</h3>
-      <blockquote><p>“Ho deciso di proporre questo progetto ai miei studenti e renderlo open source per un mio desiderio personale di aiutare le persone ipovedenti”</p></blockquote></div>
-    <div><h3>Cos’è ETA?</h3>
-      <p>Il progetto CBH (Cek Blind Helping) è un giubbino ETA coperto di videocamere che registrano ciò che circonda la persona grazie a un Arduino con intelligenza artificiale, che comunica in tempo reale gli ostacoli tramite degli auricolari ossei.</p></div>
-    <div><h3>Chi siamo?</h3>
-      <p>Siamo un gruppo di ragazzi e ragazze dell’ISIS Zanussi di Pordenone che vogliono dimostrare le proprie capacità realizzando un progetto senza precedenti.</p></div>
+    <div><h3>Un progetto personale</h3><blockquote><p>“Ho deciso di proporre questo progetto ai miei studenti e renderlo open source per un mio desiderio personale di aiutare le persone ipovedenti”</p></blockquote></div>
+    <div><h3>Cos’è ETA?</h3><p>Il progetto CBH (Cek Blind Helping) è un giubbino ETA coperto di videocamere che registrano ciò che circonda la persona grazie a un Arduino con intelligenza artificiale, che comunica in tempo reale gli ostacoli tramite degli auricolari ossei.</p></div>
+    <div><h3>Chi siamo?</h3><p>Siamo un gruppo di ragazzi e ragazze dell’ISIS Zanussi di Pordenone che vogliono dimostrare le proprie capacità realizzando un progetto senza precedenti.</p></div>
   </div>
 </div></section>
-<section id="problema" aria-labelledby="t2"><div class="largo">
-  <h2 id="t2">Che problema risolve il progetto CBH?</h2>
+<section id="problema" class="" aria-labelledby="t-problema"><div class="largo">
+  <h2 id="t-problema">Che problema risolve il progetto CBH?</h2>
+  <button type="button" class="ascolta" data-ascolta="problema" aria-describedby="t-problema" hidden>Ascolta questa parte</button>
   <div class="tre">
     <p>I cani guida sono stati usati per molti anni, però non sono sempre stati accessibili a tutti, dati i costi elevati per l’adozione e per il mantenimento, a cui non tutti riescono a stare al passo.</p>
     <p>Per questo, a favore degli ipovedenti, abbiamo pensato a una <strong>soluzione</strong>: l’ETA, un giubbotto connesso con delle <strong>telecamere</strong> che permetteranno all’individuo che lo veste di <strong>percepire</strong> tutti gli oggetti e i pericoli incombenti intorno a sé.</p>
     <div><p>È un lavoro in cui ognuno di noi sta mettendo il massimo e si prospetta una prima uscita nel <strong>2028</strong>.</p>
-      <p class="oro">Per noi, vedere non è solo una possibilità, ma è anche un diritto che appartiene a tutti: poter esplorare cosa ci circonda e vedere la bellezza lasciataci dal nostro pianeta.</p></div>
+    <p class="oro">Per noi, vedere non è solo una possibilità, ma è anche un diritto che appartiene a tutti: poter esplorare cosa ci circonda e vedere la bellezza lasciataci dal nostro pianeta.</p></div>
+  </div>
+  <div class="due alto"><figure><img src="assets/cane-guida.webp" width="1100" height="880" loading="lazy" alt="Illustrazione: una persona con bastone bianco e cane guida cammina verso un volume trasparente che indica lo spazio controllato dal cane, profondo 1 metro, largo 1,5 metri e alto 2 metri."><figcaption>Il «volume di protezione» del cane guida.</figcaption></figure>
+    <div><h3>Il riferimento: il cane guida</h3>
+      <p>Il cane guida ferma la persona davanti agli ostacoli entro circa 1 metro, fino a 2 metri d’altezza e 1,5 metri di larghezza. È affidabile, ma non accessibile a tutti:</p>
+      <ul><li>liste d’attesa, costi elevati, condizioni di vita;</li><li>il bastone bianco non protegge tronco e testa;</li><li>servono ausili economici e replicabili.</li></ul></div>
   </div>
 </div></section>
-<section id="tecnologie" aria-labelledby="t3"><div class="largo">
-  <h2 id="t3">Tecnologie</h2>
+<section id="tecnologie" class="" aria-labelledby="t-tecnologie"><div class="largo">
+  <h2 id="t-tecnologie">Tecnologie</h2>
+  <button type="button" class="ascolta" data-ascolta="tecnologie" aria-describedby="t-tecnologie" hidden>Ascolta questa parte</button>
   <div class="testo">
     <p>Abbiamo usato un Arduino Q, programmato in linguaggio C++, Python e con Arduino App Lab, che sul giubbino è alimentato da due powerbank ed è collegato a una videocamera che trasmette in tempo reale all’Arduino.</p>
     <p>Tramite un’intelligenza artificiale Arduino comunica eventuali ostacoli al non vedente tramite degli auricolari ossei. La scelta è ricaduta su questo tipo di auricolari per lasciare libero l’udito (uno dei sensi più importanti e sviluppati di una persona ipovedente).</p>
     <p><span class="oro">La videocamera</span> è quella ufficiale Arduino, collegabile tramite cavo USB alla scheda.</p>
     <p><span class="oro">L’Arduino Q</span> è una scheda ibrida formato Uno, con architettura “Dual brain” (ovvero due unità di elaborazione distinte e complementari). Unisce, infatti, un microprocessore Linux a un microcontrollore real-time, ovvero che lavora in tempo reale.</p>
-    <p><span class="oro">IA addestrata</span> da noi a riconoscere diversi ostacoli.</p>
+    <p><span class="oro">L’intelligenza artificiale</span> sarà addestrata da noi a riconoscere diversi ostacoli.</p>
+  </div>
+</div></section>
+<section id="funziona" class="" aria-labelledby="t-funziona"><div class="largo">
+  <h2 id="t-funziona">Come funziona il prototipo</h2>
+  <button type="button" class="ascolta" data-ascolta="funziona" aria-describedby="t-funziona" hidden>Ascolta questa parte</button>
+  <p class="intro">Dice a voce che cosa c’è davanti e quanto è lontano. Il sistema ripete sempre tre passi e funziona senza Internet.</p>
+  <ol class="tre passi">
+    <li><h3>Misura</h3><p>Il LiDAR misura la distanza del punto che sta al centro della scena: il mirino.</p></li>
+    <li><h3>Riconosce</h3><p>La webcam riprende la scena e l’intelligenza artificiale dà un nome agli oggetti.</p></li>
+    <li><h3>Avvisa</h3><p>Se l’oggetto nel mirino è vicino, l’auricolare dice che cos’è e a che distanza.</p></li>
+  </ol>
+  <h3 class="grande" id="t-schema">Schema a blocchi</h3>
+  <p class="intro"><span class="solo-js">Scegli un blocco per leggere a che cosa serve, oppure segui il segnale un passo alla volta.</span> Il segnale entra da LiDAR e webcam, passa per l’Arduino UNO Q ed esce verso l’auricolare e il PC. I blocchi tratteggiati sono i prossimi da aggiungere.</p>
+  <div class="schema" id="schema" role="group" aria-label="Blocchi dello schema"><div class="scheda" aria-hidden="true"><span>Arduino UNO Q</span></div><button type="button" class="blocco in" style="grid-area:lidar" data-blocco="lidar" aria-pressed="false"><strong>LiDAR TF-Luna</strong> <span>distanza di un punto</span></button><div class="freccia" style="grid-area:f1" aria-hidden="true"><span>D0/D1</span></div><button type="button" class="blocco cpu" style="grid-area:mcu" data-blocco="mcu" aria-pressed="false"><strong>Microcontrollore</strong> <span>legge il LiDAR 50 volte al secondo</span></button><button type="button" class="blocco link" style="grid-area:bridge" data-blocco="bridge" aria-pressed="false"><strong>Bridge</strong> <span>10 messaggi al secondo</span></button><button type="button" class="blocco in" style="grid-area:webcam" data-blocco="webcam" aria-pressed="false"><strong>Webcam USB</strong> <span>immagini della scena</span></button><div class="freccia" style="grid-area:f2" aria-hidden="true"><span>USB</span></div><button type="button" class="blocco cpu" style="grid-area:linux" data-blocco="linux" aria-pressed="false"><strong>Processore con Linux</strong> <span>unisce distanza e oggetti, decide che cosa dire</span></button><div class="freccia" style="grid-area:f3" aria-hidden="true"><span>Bluetooth</span></div><button type="button" class="blocco out" style="grid-area:ear" data-blocco="ear" aria-pressed="false"><strong>Auricolare Shokz</strong> <span>avvisi a voce</span></button><div class="freccia" style="grid-area:f4" aria-hidden="true"><span>Wi-Fi</span></div><button type="button" class="blocco out" style="grid-area:pc" data-blocco="pc" aria-pressed="false"><strong>PC o telefono</strong> <span>controllo per il tecnico</span></button><button type="button" class="blocco new" style="grid-area:vl" data-blocco="vl" aria-pressed="false"><strong>VL53L1X</strong> <span>da implementare · pin SDA/SCL</span></button><button type="button" class="blocco new" style="grid-area:mod" data-blocco="mod" aria-pressed="false"><strong>Modulini</strong> <span>da implementare · distanza, movimento, vibrazione</span></button></div>
+  <div class="guida solo-js"><button type="button" id="indietro">Indietro</button><button type="button" id="avanti" class="pieno">Segui il segnale</button><p id="passo" aria-live="polite"></p></div>
+  <div id="dettagli" role="region" aria-label="Spiegazione del blocco" aria-live="polite"><article id="d-lidar" class="dettaglio"><h4>LiDAR TF-Luna</h4><p>Misura il tempo che la luce infrarossa impiega ad andare e tornare: più tempo impiega, più l’ostacolo è lontano.</p><dl><div><dt>A che cosa serve</dt><dd>Dà la distanza che la voce annuncia.</dd></div><div><dt>Come si collega</dt><dd>Filo giallo sul pin D0, blu su D1 (facoltativo), alimentazione a 5 V e GND.</dd></div><div><dt>Nel progetto</dt><dd>Accetta misure da 20 cm a 8 metri, 50 volte al secondo.</dd></div><div><dt>Limite</dt><dd>Misura un punto solo. Può non vedere i vetri.</dd></div></dl></article><article id="d-mcu" class="dettaglio"><h4>Microcontrollore</h4><p>È il cervello veloce e puntuale dell’Arduino UNO Q: fa le cose che chiedono tempi precisi.</p><dl><div><dt>A che cosa serve</dt><dd>Legge il LiDAR ogni 20 millesimi di secondo e scarta le misure con un segnale troppo debole.</dd></div><div><dt>Come si collega</dt><dd>Manda le distanze alla parte Linux attraverso il Bridge.</dd></div></dl></article><article id="d-bridge" class="dettaglio"><h4>Bridge</h4><p>È il collegamento interno tra i due cervelli della scheda.</p><dl><div><dt>A che cosa serve</dt><dd>Porta le distanze dal microcontrollore al processore con Linux, 10 messaggi al secondo.</dd></div></dl></article><article id="d-webcam" class="dettaglio"><h4>Webcam USB</h4><p>Riprende la scena. L’intelligenza artificiale riconosce gli oggetti e ne dà il nome.</p><dl><div><dt>Come si collega</dt><dd>Cavo USB, anche attraverso un hub.</dd></div><div><dt>Nel progetto</dt><dd>10 immagini al secondo; l’IA ne analizza circa 2.</dd></div><div><dt>Limite</dt><dd>La distanza si conosce solo per l’oggetto che sta sotto il mirino. Degli altri si conosce solo il nome.</dd></div><div><dt>Da fare</dt><dd>Istruire l’IA sugli oggetti che non ha ancora in elenco.</dd></div></dl></article><article id="d-linux" class="dettaglio"><h4>Processore con Linux</h4><p>È il cervello potente dell’Arduino UNO Q: fa i calcoli pesanti, senza bisogno di Internet.</p><dl><div><dt>A che cosa serve</dt><dd>Riconosce gli oggetti con l’IA, li unisce alla distanza e sceglie la frase da dire.</dd></div><div><dt>Nel progetto</dt><dd>Costruisce anche la scansione 3D e la pagina web. I programmi si caricano dal PC con Arduino App Lab, un’app alla volta.</dd></div></dl></article><article id="d-ear" class="dettaglio"><h4>Auricolare Shokz</h4><p>Trasmette il suono con piccole vibrazioni sull’osso davanti all’orecchio (conduzione ossea).</p><dl><div><dt>A che cosa serve</dt><dd>Fa sentire gli avvisi lasciando le orecchie libere: si sentono ancora il traffico, le persone e il bastone.</dd></div><div><dt>Come si collega</dt><dd>Bluetooth, senza fili. Le frasi sono registrate nella scheda.</dd></div><div><dt>Limite</dt><dd>Se si scarica o si spegne non può avvisare.</dd></div></dl></article><article id="d-pc" class="dettaglio"><h4>PC o telefono</h4><p>Mostra il video con gli oggetti riconosciuti e la scansione 3D della stanza.</p><dl><div><dt>A che cosa serve</dt><dd>Il tecnico controlla che il sistema funzioni. A chi porta il giubbino non serve.</dd></div><div><dt>Come si collega</dt><dd>Wi-Fi: stessa rete della scheda, con un normale browser.</dd></div><div><dt>Privacy</dt><dd>Il video non viene registrato, ma chi è sulla stessa rete può vederlo.</dd></div></dl></article><article id="d-vl" class="dettaglio"><h4>VL53L1X</h4><p>Un secondo sensore di distanza a luce infrarossa (laser), collegato con il bus I²C a 3,3 V.</p><dl><div><dt>A che cosa serve</dt><dd>Potrebbe controllare un secondo punto, per esempio più in basso. La posizione è da decidere.</dd></div><div><dt>Prova fatta</dt><dd>A circa 31 cm misura giusto. Distanze maggiori non sono state provate.</dd></div></dl></article><article id="d-mod" class="dettaglio"><h4>Modulini</h4><p>Piccole schede Arduino, ognuna con un solo compito.</p><dl><div><dt>A che cosa serve</dt><dd>Aggiungeranno la distanza da vicino, il movimento e gli avvisi a vibrazione.</dd></div></dl></article></div>
+</div></section>
+<section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
+  <h2 id="t-prova">Prova gli avvisi</h2>
+  <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Ascolta questa parte</button>
+  <p class="intro">Più l’oggetto è vicino, più l’avviso è urgente. <span class="solo-js">Sposta l’ostacolo e ascolta che cosa direbbe il giubbino. È una simulazione: la voce è quella del tuo dispositivo.</span></p>
+  <div class="simulatore solo-js">
+    <div class="scena" aria-hidden="true"><img src="assets/giubbino.webp" width="448" height="1170" alt=""><div class="pista"><i class="raggio"></i><b id="ostacolo"></b></div></div>
+    <div class="comandi">
+      <div><label for="oggetto">Ostacolo</label><select id="oggetto"><option>Persona</option><option>Sedia</option><option>Tavolo</option><option>Bicicletta</option><option>Oggetto non riconosciuto</option></select></div>
+      <div class="cresce"><label for="distanza">Distanza: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
+    </div>
+    <p id="avviso" class="z0"></p>
+    <div class="guida"><button type="button" id="parla" class="pieno">Ascolta l’avviso</button><button type="button" id="avvicina">Fai avvicinare l’ostacolo</button></div>
+  </div>
+  <h3>Le regole della voce</h3>
+  <ul class="soglie"><li class="z0"><strong>Oltre 1 metro</strong><span>Silenzio</span><small>Non vuol dire via libera</small></li><li class="z1"><strong>1 metro</strong><span>“Attenzione, persona a 1 metro”</span><small>Appena si arriva a 1 metro</small></li><li class="z2"><strong>Da 1 metro a 50 cm</strong><span>“Persona a 80 centimetri”</span><small>Ogni 5 secondi, se si avvicina</small></li><li class="z3"><strong>Da 50 cm in giù</strong><span>“Pericolo! Persona a 40 centimetri”</span><small>Ogni 3 secondi, finché si allontana</small></li></ul>
+</div></section>
+<section id="stato" class="" aria-labelledby="t-stato"><div class="largo">
+  <h2 id="t-stato">A che punto siamo</h2>
+  <button type="button" class="ascolta" data-ascolta="stato" aria-describedby="t-stato" hidden>Ascolta questa parte</button>
+  <p class="intro">Stato del prototipo al 20 dicembre 2026.</p>
+  <div class="tre">
+    <div><h3>Funziona</h3><ul><li>App, LiDAR e riconoscimento</li><li>Voce nell’auricolare, alla velocità giusta</li><li>Avvisi quando un oggetto si avvicina</li></ul></div>
+    <div><h3>Da fare adesso</h3><ul><li>Implementare il VL53L1X e i Modulini</li><li>Istruire l’IA sugli oggetti che non ha in elenco</li><li>Finire le prove dell’app CBH Video 10</li></ul></div>
+    <div><h3>Limiti da ricordare</h3><ul><li>Controlla un punto solo</li><li>Può sbagliare il nome dell’oggetto</li><li>Può non vedere vetri e gradini</li></ul></div>
+  </div>
+  <p class="nota">È un prototipo: non sostituisce il bastone bianco.</p>
+  <div class="foto"><figure><img src="assets/scheda.webp" width="1100" height="862" loading="lazy" alt="Foto: la scheda Arduino UNO Q del prototipo, blu, con fili colorati sui pin e una piccola scheda Modulino collegata a destra."><figcaption>L’Arduino UNO Q del prototipo, con un Modulino collegato.</figcaption></figure><figure><img src="assets/lidar.webp" width="800" height="952" loading="lazy" alt="Foto ravvicinata del LiDAR TF-Luna: un piccolo contenitore nero con due lenti rotonde, trasmettitore e ricevitore, e fili colorati."><figcaption>Il LiDAR TF-Luna: le due lenti sono il trasmettitore e il ricevitore.</figcaption></figure><figure><img src="assets/banco.webp" width="766" height="1400" loading="lazy" alt="Foto dall’alto del banco di prova: il LiDAR, la scheda Arduino UNO Q e i Modulino collegati in fila con i cavetti."><figcaption>Il banco di prova, dicembre 2026.</figcaption></figure></div>
+</div></section>
+<section id="scuola" class="" aria-labelledby="t-scuola"><div class="largo">
+  <h2 id="t-scuola">Un ausilio che nasce a scuola</h2>
+  <button type="button" class="ascolta" data-ascolta="scuola" aria-describedby="t-scuola" hidden>Ascolta questa parte</button>
+  <div class="due">
+    <div><h3>Elettronica ed elettrotecnica</h3><ul><li>Progetta il sistema elettronico</li><li>Sensori, fusione e feedback</li><li>IA e firmware</li><li>Test e documentazione</li></ul></div>
+    <div><h3>Reparto Moda</h3><ul><li>Costruisce il capo indossabile</li><li>Ergonomia e vestibilità</li><li>Velcro cucito, tasche, cavi ordinati</li><li>Estetica non stigmatizzante</li></ul></div>
+  </div>
+  <h3 class="grande">Perché open source</h3>
+  <div class="due">
+    <div><h4>Accessibile a tutti</h4><p>Ricostruibile e migliorabile da altre scuole, associazioni, famiglie: abbatte costi e barriere.</p></div>
+    <div><h4>Trasparente</h4><p>Su un dispositivo legato alla sicurezza, poter vedere come funziona è un valore indispensabile.</p></div>
+    <div><h4>Duraturo</h4><p>Il lavoro vive oltre l’anno scolastico, con la possibilità di essere migliorato da chi verrà dopo.</p></div>
+    <div><h4>Etico e coerente</h4><p>Non si specula sulla disabilità; ed è coerente con l’ecosistema Arduino, aperto.</p></div>
   </div>
 </div></section>
 </main>
 <footer>
   <div class="largo">
-    <p>ISIS «Lino Zanussi», Pordenone</p>
+    <p>ISIS «Lino Zanussi», Pordenone. Referente Prof. Pierluigi Ceccon.</p>
     <p><a href="https://github.com/cecconce/CBH-CEK-Blind-Helping">Codice e documentazione del progetto su GitHub</a></p>
   </div>
 </footer>
