@@ -185,3 +185,6 @@ html.contrasto{--notte:#000;--piano:#000;--oro:#ffe500;--ciano:#7ff0ff;--linea:#
 @media(max-width:40rem){html.grande .blocco{padding:.6rem}html.grande .blocco strong{font-size:1rem}html.grande .blocco span{font-size:.85rem}select{max-width:100%}}
 .comandi>div,.comandi select{min-width:0;max-width:100%}
 .cosa,.promessa span{text-wrap:balance}
+.nota.sicurezza{margin:0 0 2.5rem;max-width:52rem;background:var(--rosso);border-color:#ff9d85;color:#fff}
+.nota.alta:has(+.sicurezza){margin-bottom:1rem}
+.posta a{font:700 clamp(1.2rem,3vw,2rem)/1.3 Outfit,Arial,sans-serif;overflow-wrap:anywhere}

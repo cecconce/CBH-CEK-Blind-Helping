@@ -73,7 +73,8 @@
     avv.className = z; avv.textContent = voce ? '“' + m + '”' : m;
     $('#cm').textContent = d + ' cm';
     dist.setAttribute('aria-valuetext', T.cm.replace('{d}', d) + (acceso ? '' : m)); // con l'avviso attivo parla già la voce
-    const s = $('.scena'); s.dataset.z = z; s.style.setProperty('--d', (d - 20) / 180);
+    const s = $('.scena'); s.dataset.z = z;
+    s.setAttribute('aria-label', T.scena.replace('{s}', T.figure[ogg.selectedIndex]).replace('{d}', d)); s.style.setProperty('--d', (d - 20) / 180);
     $$('.ostacoli img').forEach((im, i) => im.classList.toggle('qui', i === ogg.selectedIndex));
     if (d !== prima) { s.classList.add('passi-in-corso'); clearTimeout(fermo); fermo = setTimeout(() => s.classList.remove('passi-in-corso'), 650); }
     prima = d;

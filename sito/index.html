@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="assets/icona.png">
-<link rel="stylesheet" href="assets/stile-8.css">
-<script type="application/json" id="testi">{"lang": "it-IT", "ascolta": "Ascolta questa parte", "ferma": "Ferma la lettura", "segui": "Segui il segnale", "avanti": "Avanti", "ricomincia": "Ricomincia", "grande": ["Testo grande", "Testo normale"], "contrasto": ["Alto contrasto", "Contrasto normale"], "passo": "Passo {n} di {t}", "silenzio": "Silenzio. Non vuol dire via libera.", "oggetti": ["Persona", "Sedia", "Tavolo", "Bicicletta", "Ostacolo"], "metro": "Attenzione, {o} a 1 metro", "vicino": "{O} a {d} centimetri", "pericolo": "Pericolo! {O} a {d} centimetri", "cm": "{d} centimetri. ", "avvicina": "Cammina verso l’ostacolo", "stop": "Fermati", "avviso": ["Attiva avviso", "Disattiva avviso"], "attivo": "Avviso attivo", "muto": "Questo dispositivo non ha una voce disponibile: leggi l’avviso scritto."}</script>
-<script src="assets/sito-8.js" defer></script>
+<link rel="stylesheet" href="assets/stile-9.css">
+<script type="application/json" id="testi">{"lang": "it-IT", "ascolta": "Ascolta questa parte", "ferma": "Ferma la lettura", "segui": "Segui il segnale", "avanti": "Avanti", "ricomincia": "Ricomincia", "grande": ["Testo grande", "Testo normale"], "contrasto": ["Alto contrasto", "Contrasto normale"], "passo": "Passo {n} di {t}", "silenzio": "Silenzio. Non vuol dire via libera.", "oggetti": ["Persona", "Sedia", "Tavolo", "Bicicletta", "Ostacolo"], "metro": "Attenzione, {o} a 1 metro", "vicino": "{O} a {d} centimetri", "pericolo": "Pericolo! {O} a {d} centimetri", "cm": "{d} centimetri. ", "avvicina": "Cammina verso l’ostacolo", "stop": "Fermati", "scena": "Scena: a sinistra, come ostacolo, {s}. A destra il ragazzo con il giubbino CBH, rivolto verso l’ostacolo, a {d} centimetri di distanza.", "figure": ["una donna in piedi con giacca verde acqua", "una sedia di legno", "un tavolo di legno", "una bicicletta rossa", "una pila di tre scatole di cartone, che il sistema non riconosce"], "avviso": ["Attiva avviso", "Disattiva avviso"], "attivo": "Avviso attivo", "muto": "Questo dispositivo non ha una voce disponibile: leggi l’avviso scritto."}</script>
+<script src="assets/sito-9.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -29,7 +29,7 @@
 <header>
 <div class="inizio" id="inizio">
   <div class="largo">
-      <nav class="menu" aria-label="Menu principale"><a href="#progetto">Il progetto</a><a href="#problema">Il problema</a><a href="#tecnologie">Tecnologie</a><a href="#funziona">Come funziona</a><a href="#prova">Prova gli avvisi</a><a href="#stato">A che punto siamo</a><a href="#scuola">La scuola</a><a href="en/" lang="en" hreflang="en">English</a></nav>
+      <nav class="menu" aria-label="Menu principale"><a href="#progetto">Il progetto</a><a href="#problema">Il problema</a><a href="#tecnologie">Tecnologie</a><a href="#funziona">Come funziona</a><a href="#prova">Prova gli avvisi</a><a href="#stato">A che punto siamo</a><a href="#scuola">La scuola</a><a href="#contatti">Contatti</a><a href="en/" lang="en" hreflang="en">English</a></nav>
     <figure class="citazione">
       <blockquote><p>«Preferisco camminare al buio con un amico che camminare da sola nella luce.»</p></blockquote>
       <figcaption>— Helen Keller</figcaption>
@@ -57,9 +57,10 @@
   <h2 id="t-progetto">Prima di tutto</h2>
   <button type="button" class="ascolta" data-ascolta="progetto" aria-describedby="t-progetto" hidden>Ascolta questa parte</button>
   <p class="nota alta">Il progetto è in fase embrionale: quello che vedi è un primo prototipo. Andrà avanti per due anni scolastici, 2026/27 e 2027/28, e sarà open source: tutti potranno usarlo e migliorarlo.</p>
+  <p class="nota sicurezza">Il prototipo non sostituisce il bastone bianco o il cane guida e non va usato da solo per strada.</p>
   <div class="tre">
     <div><h3>Un progetto personale</h3><blockquote><p>“Ho deciso di proporre questo progetto ai miei studenti e renderlo open source per un mio desiderio personale di aiutare le persone non vedenti e ipovedenti”</p></blockquote></div>
-    <div><h3>Cos’è ETA?</h3><p>Il progetto CBH (Cek Blind Helping) è un giubbino ETA che riprende ciò che circonda la persona e, grazie a un Arduino con intelligenza artificiale, comunica in tempo reale gli ostacoli tramite degli auricolari ossei. Le videocamere sono ancora da valutare durante le prove.</p></div>
+    <div><h3>Cos’è ETA?</h3><p>Il progetto CBH (Cek Blind Helping) è un giubbino ETA: la sigla sta per <span lang="en">Electronic Travel Aid</span>, ausilio elettronico alla mobilità. Riprende ciò che circonda la persona e, grazie a un Arduino con intelligenza artificiale, comunica in tempo reale gli ostacoli tramite degli auricolari ossei. Le videocamere sono ancora da valutare durante le prove.</p></div>
     <div><h3>Chi siamo?</h3><p>Siamo un gruppo di ragazzi e ragazze dell’ISIS Zanussi di Pordenone che vogliono dimostrare le proprie capacità realizzando un progetto senza precedenti.</p></div>
   </div>
 </div></section>
@@ -68,7 +69,7 @@
   <button type="button" class="ascolta" data-ascolta="problema" aria-describedby="t-problema" hidden>Ascolta questa parte</button>
   <div class="tre">
     <p>I cani guida sono stati usati per molti anni, però non sono sempre stati accessibili a tutti, dati i costi elevati per l’adozione e per il mantenimento, a cui non tutti riescono a stare al passo.</p>
-    <p>Per questo, a favore delle persone non vedenti e ipovedenti, abbiamo pensato a una <strong>soluzione</strong>: l’ETA, un giubbotto connesso con delle <strong>telecamere</strong> che permetteranno all’individuo che lo veste di <strong>percepire</strong> tutti gli oggetti e i pericoli incombenti intorno a sé.</p>
+    <p>Per questo, a favore delle persone non vedenti e ipovedenti, abbiamo pensato a una <strong>soluzione</strong>: il giubbino ETA, connesso con delle <strong>telecamere</strong> che permetteranno all’individuo che lo veste di <strong>percepire</strong> tutti gli oggetti e i pericoli incombenti intorno a sé.</p>
     <div><p>È un lavoro in cui ognuno di noi sta mettendo il massimo e si prospetta una prima uscita nel <strong>2028</strong>.</p>
     <p class="oro">Per noi, vedere non è solo una possibilità, ma è anche un diritto che appartiene a tutti: poter esplorare cosa ci circonda e vedere la bellezza lasciataci dal nostro pianeta.</p></div>
   </div>
@@ -82,10 +83,10 @@
   <h2 id="t-tecnologie">Tecnologie</h2>
   <button type="button" class="ascolta" data-ascolta="tecnologie" aria-describedby="t-tecnologie" hidden>Ascolta questa parte</button>
   <div class="testo">
-    <p>Abbiamo usato un Arduino Q, programmato in linguaggio C++, Python e con Arduino App Lab, che sul giubbino è alimentato da un power bank ed è collegato a una videocamera che trasmette in tempo reale all’Arduino.</p>
+    <p>Abbiamo usato un Arduino UNO Q, programmato in linguaggio C++, Python e con Arduino App Lab, che sul giubbino è alimentato da un power bank ed è collegato a una videocamera che trasmette in tempo reale all’Arduino.</p>
     <p>Tramite un’intelligenza artificiale Arduino comunica eventuali ostacoli alle persone non vedenti e ipovedenti tramite degli auricolari ossei. La scelta è ricaduta su questo tipo di auricolari per lasciare libero l’udito (uno dei sensi più importanti e sviluppati delle persone non vedenti e ipovedenti).</p>
     <p><span class="oro">La videocamera</span> è quella ufficiale Arduino, collegabile tramite cavo USB alla scheda.</p>
-    <p><span class="oro">L’Arduino Q</span> è una scheda ibrida formato Uno, con architettura “Dual brain” (ovvero due unità di elaborazione distinte e complementari). Unisce, infatti, un microprocessore Linux a un microcontrollore real-time, ovvero che lavora in tempo reale.</p>
+    <p><span class="oro">L’Arduino UNO Q</span> è una scheda ibrida formato Uno, con architettura “Dual brain” (ovvero due unità di elaborazione distinte e complementari). Unisce, infatti, un microprocessore Linux a un microcontrollore real-time, ovvero che lavora in tempo reale.</p>
     <p><span class="oro">L’intelligenza artificiale</span> sarà addestrata da noi a riconoscere diversi ostacoli.</p>
   </div>
 </div></section>
@@ -107,9 +108,9 @@
 <section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
   <h2 id="t-prova">Prova gli avvisi</h2>
   <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Ascolta questa parte</button>
-  <p class="intro">Più l’oggetto è vicino, più l’avviso è urgente. <span class="solo-js">Premi «Attiva avviso» e fai camminare il ragazzo verso l’ostacolo con il cursore della distanza: senti che cosa direbbe il giubbino, finché non premi «Disattiva avviso». È una simulazione: la voce è quella del tuo dispositivo.</span></p>
+  <p class="intro">Più l’oggetto è vicino, più l’avviso è urgente. <span class="solo-js">Premi «Attiva avviso» e fai camminare il ragazzo verso l’ostacolo con il cursore della distanza: senti che cosa direbbe il giubbino, finché non premi «Disattiva avviso». Con la tastiera, la distanza si cambia con le frecce. È una simulazione: la voce è quella del tuo dispositivo.</span></p>
   <div class="simulatore solo-js">
-    <div class="scena" aria-hidden="true"><div class="ostacoli"><img src="assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="assets/cammina.webp" alt=""></div></div>
+    <div class="scena" role="img"><div class="ostacoli"><img src="assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="assets/cammina.webp" alt=""></div></div>
     <div class="comandi">
       <div><label for="oggetto">Ostacolo</label><select id="oggetto"><option>Persona</option><option>Sedia</option><option>Tavolo</option><option>Bicicletta</option><option>Oggetto non riconosciuto</option></select></div>
       <div class="cresce"><label for="distanza">Distanza dall’ostacolo: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
@@ -129,7 +130,7 @@
     <div><h3>Da fare adesso</h3><ul><li>Implementare il VL53L1X e i Modulini</li><li>Istruire l’IA sugli oggetti che non ha in elenco</li><li>Finire le prove dell’app CBH Video 10</li></ul></div>
     <div><h3>Limiti da ricordare</h3><ul><li>Controlla un punto solo</li><li>Può sbagliare il nome dell’oggetto</li><li>Può non vedere vetri e gradini</li></ul></div>
   </div>
-  <p class="nota">È un prototipo in fase embrionale: non sostituisce il bastone bianco.</p>
+  <p class="nota">Il prototipo non sostituisce il bastone bianco o il cane guida e non va usato da solo per strada.</p>
   <div class="foto"><figure><img src="assets/scheda.webp" width="1100" height="862" loading="lazy" alt="Foto: la scheda Arduino UNO Q del prototipo, blu, con fili colorati sui pin e una piccola scheda Modulino collegata a destra."><figcaption>L’Arduino UNO Q del prototipo, con un Modulino collegato.</figcaption></figure><figure><img src="assets/lidar.webp" width="800" height="952" loading="lazy" alt="Foto ravvicinata del LiDAR TF-Luna: un piccolo contenitore nero con due lenti rotonde, trasmettitore e ricevitore, e fili colorati."><figcaption>Il LiDAR TF-Luna: le due lenti sono il trasmettitore e il ricevitore.</figcaption></figure><figure><img src="assets/banco.webp" width="766" height="1400" loading="lazy" alt="Foto dall’alto del banco di prova: il LiDAR, la scheda Arduino UNO Q e i Modulino collegati in fila con i cavetti."><figcaption>Il banco di prova, dicembre 2026.</figcaption></figure></div>
 </div></section>
 <section id="scuola" class="" aria-labelledby="t-scuola"><div class="largo">
@@ -148,10 +149,17 @@
     <div><h4>Etico e coerente</h4><p>Non si specula sulla disabilità; ed è coerente con l’ecosistema Arduino, aperto.</p></div>
   </div>
 </div></section>
+<section id="contatti" class="" aria-labelledby="t-contatti"><div class="largo">
+  <h2 id="t-contatti">Contatti</h2>
+  <button type="button" class="ascolta" data-ascolta="contatti" aria-describedby="t-contatti" hidden>Ascolta questa parte</button>
+  <p class="intro">Per informazioni sul progetto scrivi al referente, Prof. Pierluigi Ceccon, ISIS «Lino Zanussi» di Pordenone.</p>
+  <p class="posta"><a href="mailto:ceccon.pierluigi@isiszanussi.pn.it?subject=Progetto%20CBH">ceccon.pierluigi<wbr>@isiszanussi.pn.it</a></p>
+</div></section>
 </main>
 <footer>
   <div class="largo">
-    <p>ISIS «Lino Zanussi», Pordenone. Referente: Prof. Pierluigi Ceccon.</p>
+    <p>ISIS «Lino Zanussi», Pordenone. Referente: Prof. Pierluigi Ceccon. <a href="mailto:ceccon.pierluigi@isiszanussi.pn.it">Scrivi un’email</a></p>
+    <p>Il prototipo non sostituisce il bastone bianco o il cane guida e non va usato da solo per strada.</p>
     <p><a href="https://github.com/cecconce/CBH-CEK-Blind-Helping">Codice e documentazione del progetto su GitHub</a></p>
   </div>
 </footer>

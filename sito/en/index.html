@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="../assets/icona.png">
-<link rel="stylesheet" href="../assets/stile-8.css">
-<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Walk towards the obstacle", "stop": "Stop walking", "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
-<script src="../assets/sito-8.js" defer></script>
+<link rel="stylesheet" href="../assets/stile-9.css">
+<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Walk towards the obstacle", "stop": "Stop walking", "scena": "Scene: on the left, as the obstacle, {s}. On the right the young man in the CBH vest, facing the obstacle, {d} centimetres away.", "figure": ["a woman in a teal jacket", "a wooden chair", "a wooden table", "a red bicycle", "a stack of three cardboard boxes, which the system does not recognise"], "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
+<script src="../assets/sito-9.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
@@ -29,7 +29,7 @@
 <header>
 <div class="inizio" id="inizio">
   <div class="largo">
-      <nav class="menu" aria-label="Main menu"><a href="#progetto">The project</a><a href="#problema">The problem</a><a href="#tecnologie">Technology</a><a href="#funziona">How it works</a><a href="#prova">Try the alerts</a><a href="#stato">Status</a><a href="#scuola">The school</a><a href="../" lang="it" hreflang="it">Italiano</a></nav>
+      <nav class="menu" aria-label="Main menu"><a href="#progetto">The project</a><a href="#problema">The problem</a><a href="#tecnologie">Technology</a><a href="#funziona">How it works</a><a href="#prova">Try the alerts</a><a href="#stato">Status</a><a href="#scuola">The school</a><a href="#contatti">Contact</a><a href="../" lang="it" hreflang="it">Italiano</a></nav>
     <figure class="citazione">
       <blockquote><p>“I would rather walk with a friend in the dark than walk alone in the light.”</p></blockquote>
       <figcaption>— Helen Keller</figcaption>
@@ -57,9 +57,10 @@
   <h2 id="t-progetto">First of all</h2>
   <button type="button" class="ascolta" data-ascolta="progetto" aria-describedby="t-progetto" hidden>Listen to this section</button>
   <p class="nota alta">The project is at an embryonic stage: what you see is a first prototype. It will run for two school years, 2026/27 and 2027/28, and it will be open source: everyone will be able to use it and improve it.</p>
+  <p class="nota sicurezza">The prototype does not replace the white cane or the guide dog and must not be relied on alone in the street.</p>
   <div class="tre">
     <div><h3>A personal project</h3><blockquote><p>“I decided to propose this project to my students and make it open source out of a personal wish to help blind and visually impaired people”</p></blockquote></div>
-    <div><h3>What is ETA?</h3><p>The CBH project (Cek Blind Helping) is an ETA (Electronic Travel Aid) vest that films what surrounds the wearer and, thanks to an Arduino with artificial intelligence, reports obstacles in real time through bone-conduction earphones. The video cameras are still to be evaluated during testing.</p></div>
+    <div><h3>What is ETA?</h3><p>The CBH project (Cek Blind Helping) is an ETA vest: ETA stands for Electronic Travel Aid, an electronic mobility aid. It films what surrounds the wearer and, thanks to an Arduino with artificial intelligence, reports obstacles in real time through bone-conduction earphones. The video cameras are still to be evaluated during testing.</p></div>
     <div><h3>Who are we?</h3><p>We are a group of students from ISIS Zanussi in Pordenone who want to show what we can do by building an unprecedented project.</p></div>
   </div>
 </div></section>
@@ -68,7 +69,7 @@
   <button type="button" class="ascolta" data-ascolta="problema" aria-describedby="t-problema" hidden>Listen to this section</button>
   <div class="tre">
     <p>Guide dogs have been used for many years, but they have not always been accessible to everyone, given the high costs of adopting and keeping one, which not everybody can keep up with.</p>
-    <p>That is why, to support blind and visually impaired people, we came up with a <strong>solution</strong>: ETA, a vest connected to <strong>cameras</strong> that will allow the wearer to <strong>perceive</strong> all the objects and impending dangers around them.</p>
+    <p>That is why, to support blind and visually impaired people, we came up with a <strong>solution</strong>: the ETA vest, connected to <strong>cameras</strong> that will allow the wearer to <strong>perceive</strong> all the objects and impending dangers around them.</p>
     <div><p>Each of us is giving our best to this work, and a first release is expected in <strong>2028</strong>.</p>
     <p class="oro">For us, seeing is not just a possibility but also a right that belongs to everyone: to explore what surrounds us and see the beauty our planet has left us.</p></div>
   </div>
@@ -82,10 +83,10 @@
   <h2 id="t-tecnologie">Technology</h2>
   <button type="button" class="ascolta" data-ascolta="tecnologie" aria-describedby="t-tecnologie" hidden>Listen to this section</button>
   <div class="testo">
-    <p>We used an Arduino Q, programmed in C++, Python and with Arduino App Lab. On the vest it is powered by a power bank and connected to a video camera that transmits to the Arduino in real time.</p>
+    <p>We used an Arduino UNO Q, programmed in C++, Python and with Arduino App Lab. On the vest it is powered by a power bank and connected to a video camera that transmits to the Arduino in real time.</p>
     <p>Using artificial intelligence, the Arduino reports any obstacles to blind and visually impaired people through bone-conduction earphones. We chose this type of earphone to leave hearing free (one of the most important and developed senses of blind and visually impaired people).</p>
     <p><span class="oro">The video camera</span> is the official Arduino one, which connects to the board with a USB cable.</p>
-    <p><span class="oro">The Arduino Q</span> is a hybrid board in the Uno format, with a “dual brain” architecture (two distinct, complementary processing units). It combines a Linux microprocessor with a real-time microcontroller.</p>
+    <p><span class="oro">The Arduino UNO Q</span> is a hybrid board in the Uno format, with a “dual brain” architecture (two distinct, complementary processing units). It combines a Linux microprocessor with a real-time microcontroller.</p>
     <p><span class="oro">The artificial intelligence</span> will be trained by us to recognise different obstacles.</p>
   </div>
 </div></section>
@@ -107,9 +108,9 @@
 <section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
   <h2 id="t-prova">Try the alerts</h2>
   <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Listen to this section</button>
-  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Press “Turn alert on” and make the young man walk towards the obstacle with the distance slider: you will hear what the vest would say until you press “Turn alert off”. This is a simulation: the voice is your device’s own.</span></p>
+  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Press “Turn alert on” and make the young man walk towards the obstacle with the distance slider: you will hear what the vest would say until you press “Turn alert off”. With the keyboard, use the arrow keys to change the distance. This is a simulation: the voice is your device’s own.</span></p>
   <div class="simulatore solo-js">
-    <div class="scena" aria-hidden="true"><div class="ostacoli"><img src="../assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="../assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="../assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="../assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="../assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="../assets/cammina.webp" alt=""></div></div>
+    <div class="scena" role="img"><div class="ostacoli"><img src="../assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="../assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="../assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="../assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="../assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="../assets/cammina.webp" alt=""></div></div>
     <div class="comandi">
       <div><label for="oggetto">Obstacle</label><select id="oggetto"><option>Person</option><option>Chair</option><option>Table</option><option>Bicycle</option><option>Unrecognised object</option></select></div>
       <div class="cresce"><label for="distanza">Distance from the obstacle: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
@@ -129,7 +130,7 @@
     <div><h3>To do now</h3><ul><li>Add the VL53L1X and the Modulino boards</li><li>Teach the AI the objects not on its list</li><li>Finish testing the CBH Video 10 app</li></ul></div>
     <div><h3>Limits to remember</h3><ul><li>It checks a single point</li><li>It may get the object’s name wrong</li><li>It may miss glass and steps</li></ul></div>
   </div>
-  <p class="nota">This is an early-stage prototype: it does not replace the white cane.</p>
+  <p class="nota">The prototype does not replace the white cane or the guide dog and must not be relied on alone in the street.</p>
   <div class="foto"><figure><img src="../assets/scheda.webp" width="1100" height="862" loading="lazy" alt="Photo: the prototype’s blue Arduino UNO Q board, with coloured wires on its pins and a small Modulino board connected on the right."><figcaption>The prototype’s Arduino UNO Q, with a Modulino connected.</figcaption></figure><figure><img src="../assets/lidar.webp" width="800" height="952" loading="lazy" alt="Close-up photo of the TF-Luna LiDAR: a small black case with two round lenses, transmitter and receiver, and coloured wires."><figcaption>The TF-Luna LiDAR: the two lenses are the transmitter and the receiver.</figcaption></figure><figure><img src="../assets/banco.webp" width="766" height="1400" loading="lazy" alt="Photo from above of the test bench: the LiDAR, the Arduino UNO Q board and the Modulino boards connected in a row with small cables."><figcaption>The test bench, December 2026.</figcaption></figure></div>
 </div></section>
 <section id="scuola" class="" aria-labelledby="t-scuola"><div class="largo">
@@ -148,10 +149,17 @@
     <div><h4>Ethical and consistent</h4><p>No profiting from disability; and it is consistent with the open Arduino ecosystem.</p></div>
   </div>
 </div></section>
+<section id="contatti" class="" aria-labelledby="t-contatti"><div class="largo">
+  <h2 id="t-contatti">Contact</h2>
+  <button type="button" class="ascolta" data-ascolta="contatti" aria-describedby="t-contatti" hidden>Listen to this section</button>
+  <p class="intro">For information about the project, write to the project lead, Prof. Pierluigi Ceccon, ISIS «Lino Zanussi», Pordenone, Italy.</p>
+  <p class="posta"><a href="mailto:ceccon.pierluigi@isiszanussi.pn.it?subject=CBH%20Project">ceccon.pierluigi<wbr>@isiszanussi.pn.it</a></p>
+</div></section>
 </main>
 <footer>
   <div class="largo">
-    <p>ISIS «Lino Zanussi», Pordenone, Italy. Project lead: Prof. Pierluigi Ceccon.</p>
+    <p>ISIS «Lino Zanussi», Pordenone, Italy. Project lead: Prof. Pierluigi Ceccon. <a href="mailto:ceccon.pierluigi@isiszanussi.pn.it">Send an email</a></p>
+    <p>The prototype does not replace the white cane or the guide dog and must not be relied on alone in the street.</p>
     <p><a href="https://github.com/cecconce/CBH-CEK-Blind-Helping">Project code and documentation on GitHub</a></p>
   </div>
 </footer>
