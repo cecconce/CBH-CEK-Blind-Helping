@@ -156,3 +156,4 @@ html.contrasto{--notte:#000;--piano:#000;--oro:#ffe500;--ciano:#7ff0ff;--linea:#
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{body,.testata{background:#fff;color:#000}.sigla,h3,.oro,a{color:#6b5600}}
 @media(max-width:40rem){html.grande .blocco{padding:.6rem}html.grande .blocco strong{font-size:1rem}html.grande .blocco span{font-size:.85rem}select{max-width:100%}}
+.comandi>div,.comandi select{min-width:0;max-width:100%}
