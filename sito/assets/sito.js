@@ -67,14 +67,16 @@
     const [z, m] = d === 100 ? ['z1', T.metro] : d > 50 ? ['z2', T.vicino] : ['z3', T.pericolo];
     return [z, m.replace('{o}', o).replace('{O}', O).replace('{d}', d), true];
   };
-  let acceso = false;
+  let acceso = false, prima = +dist.value, fermo;
   const disegna = () => {
     const [z, m, voce] = testo(), d = +dist.value;
     avv.className = z; avv.textContent = voce ? '“' + m + '”' : m;
     $('#cm').textContent = d + ' cm';
     dist.setAttribute('aria-valuetext', T.cm.replace('{d}', d) + (acceso ? '' : m)); // con l'avviso attivo parla già la voce
     const s = $('.scena'); s.dataset.z = z; s.style.setProperty('--d', (d - 20) / 180);
-    $('#ostacolo').textContent = T.oggetti[ogg.selectedIndex];
+    $$('.ostacoli img').forEach((im, i) => im.classList.toggle('qui', i === ogg.selectedIndex));
+    if (d !== prima) { s.classList.add('passi-in-corso'); clearTimeout(fermo); fermo = setTimeout(() => s.classList.remove('passi-in-corso'), 650); }
+    prima = d;
   };
   const pausa = ms => new Promise(r => setTimeout(r, ms));
 
@@ -115,7 +117,7 @@
   dist.oninput = ogg.onchange = () => { fermaCorsa(); disegna(); };
   document.addEventListener('visibilitychange', () => { if (document.hidden) { fermaCorsa(); spegni(); } });
 
-  // Dimostrazione: l'ostacolo si avvicina da solo, con l'avviso attivo
+  // Dimostrazione: il ragazzo cammina da solo verso l'ostacolo, con l'avviso attivo
   let corsa = 0, mia = false;
   function fermaCorsa() { corsa++; $('#avvicina').textContent = T.avvicina; if (mia) { mia = false; spegni(); } }
   $('#avvicina').onclick = async () => {

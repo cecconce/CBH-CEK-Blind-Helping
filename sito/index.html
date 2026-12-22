@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="assets/icona.png">
-<link rel="stylesheet" href="assets/stile.css?v=6">
-<script type="application/json" id="testi">{"lang": "it-IT", "ascolta": "Ascolta questa parte", "ferma": "Ferma la lettura", "segui": "Segui il segnale", "avanti": "Avanti", "ricomincia": "Ricomincia", "grande": ["Testo grande", "Testo normale"], "contrasto": ["Alto contrasto", "Contrasto normale"], "passo": "Passo {n} di {t}", "silenzio": "Silenzio. Non vuol dire via libera.", "oggetti": ["Persona", "Sedia", "Tavolo", "Bicicletta", "Ostacolo"], "metro": "Attenzione, {o} a 1 metro", "vicino": "{O} a {d} centimetri", "pericolo": "Pericolo! {O} a {d} centimetri", "cm": "{d} centimetri. ", "avvicina": "Fai avvicinare l’ostacolo", "stop": "Ferma l’ostacolo", "avviso": ["Attiva avviso", "Disattiva avviso"], "attivo": "Avviso attivo", "muto": "Questo dispositivo non ha una voce disponibile: leggi l’avviso scritto."}</script>
-<script src="assets/sito.js?v=6" defer></script>
+<link rel="stylesheet" href="assets/stile.css?v=7">
+<script type="application/json" id="testi">{"lang": "it-IT", "ascolta": "Ascolta questa parte", "ferma": "Ferma la lettura", "segui": "Segui il segnale", "avanti": "Avanti", "ricomincia": "Ricomincia", "grande": ["Testo grande", "Testo normale"], "contrasto": ["Alto contrasto", "Contrasto normale"], "passo": "Passo {n} di {t}", "silenzio": "Silenzio. Non vuol dire via libera.", "oggetti": ["Persona", "Sedia", "Tavolo", "Bicicletta", "Ostacolo"], "metro": "Attenzione, {o} a 1 metro", "vicino": "{O} a {d} centimetri", "pericolo": "Pericolo! {O} a {d} centimetri", "cm": "{d} centimetri. ", "avvicina": "Cammina verso l’ostacolo", "stop": "Fermati", "avviso": ["Attiva avviso", "Disattiva avviso"], "attivo": "Avviso attivo", "muto": "Questo dispositivo non ha una voce disponibile: leggi l’avviso scritto."}</script>
+<script src="assets/sito.js?v=7" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
@@ -49,7 +49,7 @@
     </div>
   </div>
   <div class="largo"><p class="sigla" lang="en"><span>Cek </span><span>Blind </span><span>Helping</span></p></div>
-  <img class="modello" src="assets/giubbino.webp" width="448" height="1170" alt="Illustrazione: un ragazzo con occhiali scuri indossa il giubbino CBH, un gilet giallo con bande riflettenti e otto piccoli sensori neri sul davanti.">
+  <img class="modello" src="assets/giubbino.webp?v=2" width="448" height="1170" alt="Illustrazione: un ragazzo con occhiali scuri indossa il giubbino CBH, un gilet giallo con bande riflettenti e otto piccoli sensori neri sul davanti.">
 </div>
 </header>
 <main id="contenuto" tabindex="-1">
@@ -107,15 +107,15 @@
 <section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
   <h2 id="t-prova">Prova gli avvisi</h2>
   <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Ascolta questa parte</button>
-  <p class="intro">Più l’oggetto è vicino, più l’avviso è urgente. <span class="solo-js">Premi «Attiva avviso» e muovi l’ostacolo: senti che cosa direbbe il giubbino, finché non premi «Disattiva avviso». È una simulazione: la voce è quella del tuo dispositivo.</span></p>
+  <p class="intro">Più l’oggetto è vicino, più l’avviso è urgente. <span class="solo-js">Premi «Attiva avviso» e fai camminare il ragazzo verso l’ostacolo con il cursore della distanza: senti che cosa direbbe il giubbino, finché non premi «Disattiva avviso». È una simulazione: la voce è quella del tuo dispositivo.</span></p>
   <div class="simulatore solo-js">
-    <div class="scena" aria-hidden="true"><img src="assets/giubbino.webp" width="448" height="1170" alt=""><div class="pista"><i class="raggio"></i><b id="ostacolo"></b></div></div>
+    <div class="scena" aria-hidden="true"><div class="ostacoli"><img src="assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="assets/cammina.webp" alt=""></div></div>
     <div class="comandi">
       <div><label for="oggetto">Ostacolo</label><select id="oggetto"><option>Persona</option><option>Sedia</option><option>Tavolo</option><option>Bicicletta</option><option>Oggetto non riconosciuto</option></select></div>
-      <div class="cresce"><label for="distanza">Distanza: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
+      <div class="cresce"><label for="distanza">Distanza dall’ostacolo: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
     </div>
     <p id="avviso" class="z0"></p>
-    <div class="guida"><button type="button" id="parla" class="pieno">Attiva avviso</button><button type="button" id="avvicina">Fai avvicinare l’ostacolo</button></div>
+    <div class="guida"><button type="button" id="parla" class="pieno">Attiva avviso</button><button type="button" id="avvicina">Cammina verso l’ostacolo</button></div>
   </div>
   <h3>Le regole della voce</h3>
   <ul class="soglie"><li class="z0"><strong>Oltre 1 metro</strong><span>Silenzio</span><small>Non vuol dire via libera</small></li><li class="z1"><strong>1 metro</strong><span>“Attenzione, persona a 1 metro”</span><small>Appena si arriva a 1 metro</small></li><li class="z2"><strong>Da 1 metro a 50 cm</strong><span>“Persona a 80 centimetri”</span><small>Ogni 5 secondi, se si avvicina</small></li><li class="z3"><strong>Da 50 cm in giù</strong><span>“Pericolo! Persona a 40 centimetri”</span><small>Ogni 3 secondi, finché si allontana</small></li></ul>

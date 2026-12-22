@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="../assets/icona.png">
-<link rel="stylesheet" href="../assets/stile.css?v=6">
-<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Bring the obstacle closer", "stop": "Stop the obstacle", "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
-<script src="../assets/sito.js?v=6" defer></script>
+<link rel="stylesheet" href="../assets/stile.css?v=7">
+<script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Walk towards the obstacle", "stop": "Stop walking", "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
+<script src="../assets/sito.js?v=7" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
@@ -49,7 +49,7 @@
     </div>
   </div>
   <div class="largo"><p class="sigla" lang="en"><span>Cek </span><span>Blind </span><span>Helping</span></p></div>
-  <img class="modello" src="../assets/giubbino.webp" width="448" height="1170" alt="Illustration: a young man in dark glasses wears the CBH vest, a yellow vest with reflective bands and eight small black sensors on the front.">
+  <img class="modello" src="../assets/giubbino.webp?v=2" width="448" height="1170" alt="Illustration: a young man in dark glasses wears the CBH vest, a yellow vest with reflective bands and eight small black sensors on the front.">
 </div>
 </header>
 <main id="contenuto" tabindex="-1">
@@ -107,15 +107,15 @@
 <section id="prova" class="" aria-labelledby="t-prova"><div class="largo">
   <h2 id="t-prova">Try the alerts</h2>
   <button type="button" class="ascolta" data-ascolta="prova" aria-describedby="t-prova" hidden>Listen to this section</button>
-  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Press “Turn alert on” and move the obstacle: you will hear what the vest would say until you press “Turn alert off”. This is a simulation: the voice is your device’s own.</span></p>
+  <p class="intro">The closer the object, the more urgent the alert. <span class="solo-js">Press “Turn alert on” and make the young man walk towards the obstacle with the distance slider: you will hear what the vest would say until you press “Turn alert off”. This is a simulation: the voice is your device’s own.</span></p>
   <div class="simulatore solo-js">
-    <div class="scena" aria-hidden="true"><img src="../assets/giubbino.webp" width="448" height="1170" alt=""><div class="pista"><i class="raggio"></i><b id="ostacolo"></b></div></div>
+    <div class="scena" aria-hidden="true"><div class="ostacoli"><img src="../assets/ostacolo-persona.webp" alt="" style="--h:168"><img src="../assets/ostacolo-sedia.webp" alt="" style="--h:82"><img src="../assets/ostacolo-tavolo.webp" alt="" style="--h:80"><img src="../assets/ostacolo-bicicletta.webp" alt="" style="--h:105"><img src="../assets/ostacolo-scatole.webp" alt="" style="--h:98"></div><div class="pista"><i class="raggio"></i><img class="omino" src="../assets/cammina.webp" alt=""></div></div>
     <div class="comandi">
       <div><label for="oggetto">Obstacle</label><select id="oggetto"><option>Person</option><option>Chair</option><option>Table</option><option>Bicycle</option><option>Unrecognised object</option></select></div>
-      <div class="cresce"><label for="distanza">Distance: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
+      <div class="cresce"><label for="distanza">Distance from the obstacle: <span id="cm">150 cm</span></label><input type="range" id="distanza" min="20" max="200" step="10" value="150"></div>
     </div>
     <p id="avviso" class="z0"></p>
-    <div class="guida"><button type="button" id="parla" class="pieno">Turn alert on</button><button type="button" id="avvicina">Bring the obstacle closer</button></div>
+    <div class="guida"><button type="button" id="parla" class="pieno">Turn alert on</button><button type="button" id="avvicina">Walk towards the obstacle</button></div>
   </div>
   <h3>The voice rules</h3>
   <ul class="soglie"><li class="z0"><strong>Beyond 1 metre</strong><span>Silence</span><small>It does not mean all clear</small></li><li class="z1"><strong>1 metre</strong><span>“Warning, person at 1 metre”</span><small>As soon as 1 metre is reached</small></li><li class="z2"><strong>From 1 metre to 50 cm</strong><span>“Person at 80 centimetres”</span><small>Every 5 seconds, if it gets closer</small></li><li class="z3"><strong>50 cm and below</strong><span>“Danger! Person at 40 centimetres”</span><small>Every 3 seconds, until it moves away</small></li></ul>
