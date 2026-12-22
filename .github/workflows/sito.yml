@@ -13,15 +13,26 @@ concurrency:
   group: pages
   cancel-in-progress: true
 jobs:
-  pubblica:
+  prepara:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sito
-      - id: deploy
+  pubblica:
+    needs: prepara
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://cecconce.github.io/CBH-CEK-Blind-Helping/
+    steps:
+      # A volte GitHub non vede subito il pacchetto appena caricato: si aspetta e, se serve, si riprova.
+      - run: sleep 10
+      - id: primo
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - if: steps.primo.outcome == 'failure'
+        run: sleep 45
+      - if: steps.primo.outcome == 'failure'
         uses: actions/deploy-pages@v4
