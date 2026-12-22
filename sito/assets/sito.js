@@ -79,7 +79,7 @@
   const pausa = ms => new Promise(r => setTimeout(r, ms));
 
   // Avviso sonoro: finché è attivo parla a ogni spostamento; sotto i 50 cm ripete il pericolo ogni 3 secondi
-  let turno = 0;
+  let turno = 0, pronunciato = '';
   function spegni() {
     if (!acceso) return;
     acceso = false; turno++; if (S) S.cancel();
@@ -91,7 +91,8 @@
     if (!S || !S.getVoices().length) { if (!$('#muto')) avv.insertAdjacentHTML('afterend', `<p id="muto" role="status">${T.muto}</p>`); return; }
     $('#muto')?.remove();
     let detto = '', zona = '', quando = 0;
-    await frase(T.attivo);
+    pronunciato = ''; await frase(T.attivo);
+    if (acceso && n === turno) pronunciato = T.attivo;
     while (acceso && n === turno) {
       const [z, m, voce] = testo();
       if (!voce) detto = zona = '';
@@ -104,7 +105,7 @@
           if (zona !== 'z3' && testo()[0] === 'z3') { S.cancel(); break; }
           await pausa(60);
         }
-        quando = Date.now();
+        quando = Date.now(); if (finita) pronunciato = m;
       }
       await pausa(80);
     }
@@ -122,12 +123,20 @@
     const c = ++corsa; $('#avvicina').textContent = T.stop;
     dist.value = 200; disegna();
     if (!acceso) { mia = true; accendi(); }
-    await pausa(1500);
+    // Ogni passo aspetta che la voce abbia finito la frase, poi lascia un respiro
+    const detta = async m => {
+      if (!S || !S.getVoices().length) return pausa(2500);
+      const via = Date.now();
+      while (c === corsa && pronunciato !== m && Date.now() - via < 10000) await pausa(60);
+    };
+    await detta(T.attivo);
     for (let d = 190; d >= 30; d -= 10) {
       if (c !== corsa) return;
-      dist.value = d; disegna(); await pausa(d > 100 ? 350 : 900);
+      dist.value = d; disegna();
+      const [, m, voce] = testo();
+      if (voce) { await detta(m); await pausa(1000); } else await pausa(700);
     }
-    await pausa(3500);
+    await pausa(1500);
     if (c === corsa) fermaCorsa();
   };
   if (S) S.getVoices();
