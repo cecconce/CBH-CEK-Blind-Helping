@@ -12,6 +12,22 @@ a:focus-visible{outline:3px solid var(--oro);outline-offset:4px;border-radius:2p
 .salta{position:absolute;left:1rem;top:-6rem;background:var(--notte);color:var(--bianco);padding:.75rem 1rem;z-index:9}
 .salta:focus{top:1rem}
 
+/* Apertura: due file di orme affiancate, dal buio alla luce */
+.inizio{background:radial-gradient(60rem 34rem at 100% 78%,#dbb10047,transparent 70%),linear-gradient(100deg,#05070b 0%,#0b0f17 45%,var(--notte) 100%);padding-bottom:clamp(2.5rem,6vw,5rem);overflow:hidden}
+.inizio .menu a{color:var(--bianco)}
+.citazione{padding-top:clamp(2rem,5vw,4.5rem)}
+.citazione blockquote p{font:600 clamp(2.1rem,5.4vw,4.5rem)/1.12 Outfit,Arial,sans-serif;letter-spacing:-.015em;margin:0;text-wrap:balance;max-width:17em}
+.citazione figcaption{font-size:clamp(1.1rem,1.8vw,1.35rem);margin-top:1.25rem}
+.cosa{font-size:clamp(1.15rem,1.9vw,1.45rem);line-height:1.5;max-width:34em;margin:clamp(1.5rem,3vw,2.5rem) 0 0}
+.orme{display:block;width:100%;height:clamp(8.5rem,14.6vw,13rem);margin-block:clamp(1rem,2.5vw,2rem)}
+.orme .io{fill:var(--bianco)}.orme .tu{fill:var(--oro)}
+.promessa{font:700 clamp(1.7rem,3.9vw,3.1rem)/1.2 Outfit,Arial,sans-serif;margin:0}
+.promessa span{display:block}
+@media(prefers-reduced-motion:no-preference){
+ .orme g{animation:passo .5s ease-out backwards;animation-delay:calc(.4s + var(--n)*.11s)}
+ @keyframes passo{from{opacity:0}}
+}
+.contrasto .inizio{background:#000;border-bottom:1px solid #fff}
 .testata{position:relative;background:var(--notte)}
 .fascia{background:var(--bianco) url(sfondo.webp) center/cover;color:var(--notte)}
 .menu{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;padding-block:1rem}
@@ -158,3 +174,4 @@ html.contrasto{--notte:#000;--piano:#000;--oro:#ffe500;--ciano:#7ff0ff;--linea:#
 @media print{body,.testata{background:#fff;color:#000}.sigla,h3,.oro,a{color:#6b5600}}
 @media(max-width:40rem){html.grande .blocco{padding:.6rem}html.grande .blocco strong{font-size:1rem}html.grande .blocco span{font-size:.85rem}select{max-width:100%}}
 .comandi>div,.comandi select{min-width:0;max-width:100%}
+.cosa,.promessa span{text-wrap:balance}

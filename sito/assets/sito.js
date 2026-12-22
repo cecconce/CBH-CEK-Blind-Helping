@@ -31,8 +31,8 @@
     b.onclick = async () => {
       const mio = attivo === b; fermaCorsa(); spegni(); zitto(); if (mio) return;
       const g = giro; attivo = b; b.textContent = T.ferma;
-      const zona = b.dataset.ascolta === 'tutto' ? $('#contenuto') : $('#' + b.dataset.ascolta);
-      const pezzi = $$('h2,h3,h4,p,li,dt,dd,figcaption', zona)
+      const zone = b.dataset.ascolta === 'tutto' ? [$('#inizio'), $('#contenuto')] : [$('#' + b.dataset.ascolta)];
+      const pezzi = zone.flatMap(z => $$('h2,h3,h4,p,li,dt,dd,figcaption', z))
         .filter(e => !e.closest('.simulatore,.guida') && !(e.matches('li') && e.querySelector('h3')) && !(e.matches('p') && e.closest('li')?.matches('.z0,.z1,.z2,.z3')))
         .map(e => e.matches('.soglie li') ? [...e.children].map(c => c.textContent).join('. ') : [...e.childNodes].map(n => n.textContent).join(''))
         .map(t => t.replace(/\s+/g, ' ').trim()).filter(Boolean);
