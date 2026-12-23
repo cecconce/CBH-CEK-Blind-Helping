@@ -15,9 +15,9 @@
 <meta property="og:image" content="https://cecconce.github.io/CBH-CEK-Blind-Helping/assets/anteprima.jpg">
 <meta name="theme-color" content="#141a24">
 <link rel="icon" type="image/png" href="../assets/icona.png">
-<link rel="stylesheet" href="../assets/stile-9.css">
+<link rel="stylesheet" href="../assets/stile-10.css">
 <script type="application/json" id="testi">{"lang": "en-GB", "ascolta": "Listen to this section", "ferma": "Stop reading", "segui": "Follow the signal", "avanti": "Next", "ricomincia": "Start again", "grande": ["Large text", "Normal text"], "contrasto": ["High contrast", "Normal contrast"], "passo": "Step {n} of {t}", "silenzio": "Silence. It does not mean all clear.", "oggetti": ["Person", "Chair", "Table", "Bicycle", "Obstacle"], "metro": "Warning, {o} at 1 metre", "vicino": "{O} at {d} centimetres", "pericolo": "Danger! {O} at {d} centimetres", "cm": "{d} centimetres. ", "avvicina": "Walk towards the obstacle", "stop": "Stop walking", "scena": "Scene: on the left, as the obstacle, {s}. On the right the young man in the CBH vest, facing the obstacle, {d} centimetres away.", "figure": ["a woman in a teal jacket", "a wooden chair", "a wooden table", "a red bicycle", "a stack of three cardboard boxes, which the system does not recognise"], "avviso": ["Turn alert on", "Turn alert off"], "attivo": "Alert on", "muto": "This device has no voice available: read the written alert."}</script>
-<script src="../assets/sito-9.js" defer></script>
+<script src="../assets/sito-10.js" defer></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
@@ -29,7 +29,7 @@
 <header>
 <div class="inizio" id="inizio">
   <div class="largo">
-      <nav class="menu" aria-label="Main menu"><a href="#progetto">The project</a><a href="#problema">The problem</a><a href="#tecnologie">Technology</a><a href="#funziona">How it works</a><a href="#prova">Try the alerts</a><a href="#stato">Status</a><a href="#scuola">The school</a><a href="#contatti">Contact</a><a href="../" lang="it" hreflang="it">Italiano</a></nav>
+      <nav class="menu" aria-label="Main menu"><a href="#progetto">The project</a><a href="#problema">The problem</a><a href="#tecnologie">Technology</a><a href="#funziona">How it works</a><a href="#prova">Try the alerts</a><a href="#scatoline">The boxes</a><a href="#stato">Status</a><a href="#scuola">The school</a><a href="#contatti">Contact</a><a href="../" lang="it" hreflang="it">Italiano</a></nav>
     <figure class="citazione">
       <blockquote><p>“I would rather walk with a friend in the dark than walk alone in the light.”</p></blockquote>
       <figcaption>— Helen Keller</figcaption>
@@ -120,6 +120,21 @@
   </div>
   <h3>The voice rules</h3>
   <ul class="soglie"><li class="z0"><strong>Beyond 1 metre</strong><span>Silence</span><small>It does not mean all clear</small></li><li class="z1"><strong>1 metre</strong><span>“Warning, person at 1 metre”</span><small>As soon as 1 metre is reached</small></li><li class="z2"><strong>From 1 metre to 50 cm</strong><span>“Person at 80 centimetres”</span><small>Every 5 seconds, if it gets closer</small></li><li class="z3"><strong>50 cm and below</strong><span>“Danger! Person at 40 centimetres”</span><small>Every 3 seconds, until it moves away</small></li></ul>
+</div></section>
+<section id="scatoline" class="" aria-labelledby="t-scatoline"><div class="largo">
+  <h2 id="t-scatoline">The boxes for the components</h2>
+  <button type="button" class="ascolta" data-ascolta="scatoline" aria-describedby="t-scatoline" hidden>Listen to this section</button>
+  <p class="intro">On the vest, the electronics must stay in place and be protected. That is why the project includes small boxes designed in 3D, which open and close without tools. The starting point is a drawing by the project lead.</p>
+  <p class="nota">For now they exist only as computer drawings: they have not been printed or tested yet.</p>
+  <div class="modelli"><figure><img src="../assets/scatola-uno.webp" width="1100" height="900" loading="lazy" alt="3D drawing: the closed box for the Arduino UNO Q, with a grey base and a yellow lid. The lid has the letters ETA and openings for the connectors; a tab with raised ridges sticks out at the front. A curved edge with sewing holes extends from the base."><figcaption>The Arduino UNO Q box, closed.</figcaption></figure><figure><img src="../assets/scatola-uno-aperta.webp" width="1100" height="900" loading="lazy" alt="3D drawing: the same box with the lid raised. Inside the base are the small posts that hold the board in place."><figcaption>The same box, open: the posts hold the board in place.</figcaption></figure><figure><img src="../assets/scatole-modulini.webp" width="1100" height="900" loading="lazy" alt="3D drawing: four smaller boxes with the same base. The lids differ: one has an oval window, one is closed, one has a grid of small holes and one has three keys marked with one, two and three dots."><figcaption>The four boxes for the Modulino boards.</figcaption></figure></div>
+  <div class="tre">
+    <div><h3>For the Arduino UNO Q</h3><p>It measures about 7.4 × 6.6 centimetres and is 2.1 high, not counting the sewing edge. The openings leave the USB‑C port, the connectors and the LED matrix free.</p></div><div><h3>For the Modulino boards</h3><p>They measure about 4.6 × 3.8 centimetres and are 1.3 high. The base is the same for all of them, only the lid changes:</p><ul><li>with a window for the distance sensor;</li><li>closed for vibration and movement;</li><li>with a grid for the buzzer;</li><li>with three keys that can be told apart by touch for the buttons.</li></ul></div><div><h3>On the vest</h3><p>Each box has a curved edge with no sharp corners, with holes for sewing it to the vest. It can also be glued.</p></div>
+  </div>
+  <h3 class="grande">How it opens</h3>
+  <ol class="tre passi"><li><h4>Press</h4><p>Find the tab with the raised ridges with your fingers and press it.</p></li><li><h4>Pull</h4><p>Pull the lid about 2 millimetres towards you.</p></li><li><h4>Lift</h4><p>Lift the lid.</p></li></ol>
+  <p class="chiudi">To close it, first slide in the two teeth at the back, then press the front until it clicks.</p>
+  <h3 class="grande">Next steps and limits</h3>
+  <ul><li>Print just one small box and test the closure several times.</li><li>Correct the drawing, if needed, and print the others.</li><li>The openings do not protect the board from rain and sweat.</li></ul>
 </div></section>
 <section id="stato" class="" aria-labelledby="t-stato"><div class="largo">
   <h2 id="t-stato">Where we are now</h2>
